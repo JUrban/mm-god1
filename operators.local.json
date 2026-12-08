@@ -393,5 +393,6 @@
   "wgd-tensor-field": "(godTensorField {W} {A} {B} {H})",
   "cresv": "godScalarRestriction",
   "ccytp": "godCyclotomicPolynomials",
-  "ctripp": "godScalarTripleProduct"
+  "ctripp": "godScalarTripleProduct",
+  "clininds": "godLinearIndependenceOfSets"
 }

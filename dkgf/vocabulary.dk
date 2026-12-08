@@ -2,3 +2,4 @@ godTensorField : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass ->
 godScalarRestriction : Elem mmClass.
 godCyclotomicPolynomials : Elem mmClass.
 godScalarTripleProduct : Elem mmClass.
+godLinearIndependenceOfSets : Elem mmClass.
