@@ -1,0 +1,104 @@
+[
+  {
+    "unit": 1,
+    "span": [
+      17,
+      50
+    ],
+    "sha256": "e5e9ed7e98cf3ef40fd5c3bfaa4b377c970c2383ea2fc93bed1e2778435c406d",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Section heading."
+  },
+  {
+    "unit": 1,
+    "span": [
+      50,
+      113
+    ],
+    "sha256": "7a27753e37a096484c39037d6f4390d5d6d641809ba9cc4e1ee6d7731da34f84",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "fixture-chain"
+    ],
+    "note": "Synthetic fixture."
+  },
+  {
+    "unit": 1,
+    "kind": "proof",
+    "status": "checked",
+    "labels": [
+      "fixture-chain"
+    ],
+    "note": "Both uses of the rule follow the synthetic source.",
+    "proof_steps": {
+      "fixture-chain": [
+        "53",
+        "qed"
+      ]
+    },
+    "span": [
+      113,
+      172
+    ],
+    "sha256": "1678bb46baffc6b11be2dadf600b753b329b50fdf424ebed71d59bda5e1b9538"
+  },
+  {
+    "unit": 1,
+    "span": [
+      172,
+      204
+    ],
+    "sha256": "44b607d570b6423a0ae4ccd7fa3450134d3864c0eac2eb2f5ffa8635995b5f4c",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "fixture-reflex"
+    ],
+    "note": "Synthetic fixture."
+  },
+  {
+    "unit": 1,
+    "span": [
+      204,
+      280
+    ],
+    "sha256": "ab75db09a5a2ecea9450d4667d6bdf94f8bcd270bbdcfb61e26434f59fa86c22",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "fixture-fresh"
+    ],
+    "note": "Synthetic fixture."
+  },
+  {
+    "unit": 1,
+    "span": [
+      280,
+      347
+    ],
+    "sha256": "5ad3423febbce0ff9f49f6024a717a3d9789af9914eaf427712ba6c1a5c980a0",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "df-fixture"
+    ],
+    "note": "Synthetic fixture."
+  },
+  {
+    "unit": 1,
+    "span": [
+      347,
+      435
+    ],
+    "sha256": "a8e85a517aa903dd1df7807bf9abb05fd1ca4e8470f9bd9121a0e7505db35187",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "df-ov"
+    ],
+    "note": "Direct library reuse for the fixture."
+  }
+]

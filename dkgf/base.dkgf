@@ -1,0 +1,15 @@
+mmSet : set_Noun
+mmClass : class_Noun
+mmLift : $#1$
+mmEqual : Eq_Adj2 | Eq_Compar
+mmMember : element_Noun2 | element_Compar
+mmSubset : subseteq_Noun2 | subseteq_Compar
+mmUnion : union_FunC | union_Oper2
+mmIntersection : intersection_FunC | intersection_Oper2
+mmEmpty : emptyset_Name | emptyset_Const
+mmUniverse : universeset_Name | universeset_Const
+mmValue : "the value of #1 at #2" | $#1(#2)$
+mmBinary : "the value of #1 at #2 and #3" | $#2 \mathbin{#1} #3$
+mmPair : "the ordered pair of #1 and #2" | $\langle #1,#2\rangle$
+mmProduct : cartesian_FunC | cartesian_Oper2
+mmMap : "#1 is a function from #2 to #3" | $#1 : #2 \longrightarrow #3$

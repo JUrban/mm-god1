@@ -1,0 +1,21 @@
+{
+  "wn": "(not {ph})",
+  "wi": "(if {ph} {ps})",
+  "wb": "(iff {ph} {ps})",
+  "wa": "(and {ph} {ps})",
+  "wo": "(or {ph} {ps})",
+  "w3a": "(and {ph} (and {ps} {ch}))",
+  "cv": "(mmLift {x})",
+  "wceq": "(mmEqual {A} {B})",
+  "wcel": "(mmMember {A} {B})",
+  "wss": "(mmSubset {A} {B})",
+  "cun": "(mmUnion {A} {B})",
+  "cin": "(mmIntersection {A} {B})",
+  "c0": "mmEmpty",
+  "cvv": "mmUniverse",
+  "cfv": "(mmValue {F} {A})",
+  "co": "(mmBinary {F} {A} {B})",
+  "cop": "(mmPair {A} {B})",
+  "cxp": "(mmProduct {A} {B})",
+  "wf": "(mmMap {F} {A} {B})"
+}

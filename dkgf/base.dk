@@ -1,0 +1,15 @@
+mmSet : Set.
+mmClass : Set.
+mmLift : Elem mmSet -> Elem mmClass.
+mmEqual : Elem mmClass -> Elem mmClass -> Prop.
+mmMember : Elem mmClass -> Elem mmClass -> Prop.
+mmSubset : Elem mmClass -> Elem mmClass -> Prop.
+mmUnion : Elem mmClass -> Elem mmClass -> Elem mmClass.
+mmIntersection : Elem mmClass -> Elem mmClass -> Elem mmClass.
+mmEmpty : Elem mmClass.
+mmUniverse : Elem mmClass.
+mmValue : Elem mmClass -> Elem mmClass -> Elem mmClass.
+mmBinary : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+mmPair : Elem mmClass -> Elem mmClass -> Elem mmClass.
+mmProduct : Elem mmClass -> Elem mmClass -> Elem mmClass.
+mmMap : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.

@@ -1,0 +1,1 @@
+fixtureImpl : "#1 is sufficient for #2" | $#1 \mathbin{\Rightarrow_{f}} #2$
