@@ -1,0 +1,6 @@
+godRightModuleDual : $(#1)^{*}$
+godDualChart : $\theta_{#1,#2,#3}$
+godBidualMap : $j_{#1}$
+godOrdinalRecursion : $\operatorname{rec}(#1,#2)$
+godOrdinalSuccessor : $\operatorname{suc}(#1)$
+godHomTranspose : $({}^{t}#3)_{#1,#2}$

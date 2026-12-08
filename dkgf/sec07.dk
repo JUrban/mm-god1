@@ -1,0 +1,137 @@
+godGroup : Elem mmClass -> Prop.
+godAbelian : Elem mmClass -> Prop.
+godGroups : Elem mmClass.
+godGroupOperation : Elem mmClass.
+godGroupOperationSlot : Elem mmClass.
+godGroupInversion : Elem mmClass.
+godStructureIndices : Elem mmClass.
+godUnorderedPair : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godLeftOpenInterval : Elem mmClass.
+godExtendedReals : Elem mmClass.
+godFiniteSets : Elem mmClass.
+godSymmetricDifference : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godEquinumerosity : Elem mmClass.
+godCardinalDomination : Elem mmClass.
+godCardinal : Elem mmClass.
+godFiniteCardinality : Elem mmClass.
+godResidueRing : Elem mmClass.
+godIntegerRingHomomorphism : Elem mmClass.
+godCommutativeRings : Elem mmClass.
+godRings : Elem mmClass.
+godOrdinals : Elem mmClass.
+godOmega : Elem mmClass.
+godSymmetricGroup : Elem mmClass.
+godFactorial : Elem mmClass.
+godStructureRestriction : Elem mmClass.
+godTriple : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godDecimal : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godFour : Elem mmClass.
+godFive : Elem mmClass.
+godSix : Elem mmClass.
+godSeven : Elem mmClass.
+godEight : Elem mmClass.
+godNine : Elem mmClass.
+godRealField : Elem mmClass.
+godComplexField : Elem mmClass.
+godIntegerRing : Elem mmClass.
+godFields : Elem mmClass.
+godDivisionRings : Elem mmClass.
+godStructurePower : Elem mmClass.
+godStructureProduct : Elem mmClass.
+godAbelianGroups : Elem mmClass.
+godMonoids : Elem mmClass.
+godScalar : Elem mmClass.
+godFirstProjection : Elem mmClass.
+godSecondProjection : Elem mmClass.
+godPointwiseOperation : Elem mmClass -> Elem mmClass.
+godIsRelation : Elem mmClass -> Prop.
+godSubgroups : Elem mmClass.
+godGroupDifference : Elem mmClass.
+godGroupHomomorphisms : Elem mmClass.
+godIntegerRemainder : Elem mmClass.
+godFloor : Elem mmClass.
+godIntegerGroupMultiple : Elem mmClass.
+godGeometryDistance : Elem mmClass.
+godNumericPower : Elem mmClass.
+godFamilyIntersection : Elem mmClass -> Elem mmClass.
+godIsometries : Elem mmClass.
+godMatrices : Elem mmClass.
+godMatrixDeterminant : Elem mmClass.
+godMultiplicativeStructure : Elem mmClass.
+godRingMultiplication : Elem mmClass.
+godRealEuclideanSpace : Elem mmClass.
+godSquareRoot : Elem mmClass.
+godGroupSum : Elem mmClass.
+godImage : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godFiniteLcm : Elem mmClass.
+godLeftModules : Elem mmClass.
+godLinearSpan : Elem mmClass.
+godLinearSubspaces : Elem mmClass.
+godRingAsModule : Elem mmClass.
+godScalarMultiplication : Elem mmClass.
+godAlgebraicClosureSystems : Elem mmClass.
+godCentralizer : Elem mmClass.
+godCyclicGroups : Elem mmClass.
+godMooreClosure : Elem mmClass.
+godMooreFamilies : Elem mmClass.
+godWordConcatenation : Elem mmClass.
+godRationalDenominator : Elem mmClass.
+godFreeLeftModule : Elem mmClass.
+godFiniteSupport : Elem mmClass.
+godGroupIsomorphisms : Elem mmClass.
+godMonoidHomomorphisms : Elem mmClass.
+godRationalNumerator : Elem mmClass.
+godOppositeGroup : Elem mmClass.
+godWordReversal : Elem mmClass.
+godOneLetterWord : Elem mmClass -> Elem mmClass.
+godSubmonoids : Elem mmClass.
+godSubrings : Elem mmClass.
+godRingUnit : Elem mmClass.
+godCoordinateUnits : Elem mmClass.
+godWords : Elem mmClass -> Elem mmClass.
+godIntegerModule : Elem mmClass.
+godFinitelyGenerated : Elem mmClass -> Prop.
+godGenerates : Elem mmClass -> Elem mmClass -> Prop.
+godTwoElementSubsets : Elem mmClass.
+godPermutationSwap : Elem mmClass.
+godEquivalenceClass : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godNormalSubgroups : Elem mmClass.
+godGroupCosetRelation : Elem mmClass.
+godQuotientSet : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godQuotientStructure : Elem mmClass.
+godUnionOfFamily : Elem mmClass -> Elem mmClass.
+godEquivalenceRelation : Elem mmClass -> Elem mmClass -> Prop.
+godElementOrder : Elem mmClass.
+godRealExponentiation : Elem mmClass.
+godGroupIsomorphismRelation : Elem mmClass.
+godNaturalLogarithm : Elem mmClass.
+godGroupActions : Elem mmClass.
+godOrdinalOne : Elem mmClass.
+godPrimeNumbers : Elem mmClass.
+godBinaryProductOfStructures : Elem mmClass.
+godStructureImage : Elem mmClass.
+godCenter : Elem mmClass.
+godTranspose : Elem mmClass -> Elem mmClass.
+godAssociativeAlgebras : Elem mmClass.
+godCurry : Elem mmClass -> Elem mmClass.
+godLinearlyIndependentFamily : Elem mmClass.
+godMatrixVectorMultiplication : Elem mmClass.
+godRingUnits : Elem mmClass.
+godComplexConjugation : Elem mmClass.
+godSubcomplexPreHilbertSpaces : Elem mmClass.
+godInnerProduct : Elem mmClass.
+godNormedGroups : Elem mmClass.
+godNorm : Elem mmClass.
+godPreHilbertSpaces : Elem mmClass.
+godMatrixMultiplication : Elem mmClass.
+godOrderedTriple : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godToSubcomplexPreHilbertSpace : Elem mmClass.
+godLeftVectorSpaces : Elem mmClass.
+godPrimePowerGroupRelation : Elem mmClass.
+godCommutativeMonoids : Elem mmClass.
+godFunctionIterates : Elem mmClass.
+godPrimeValuation : Elem mmClass.
+godGroupExponent : Elem mmClass.
+godInternalDirectProduct : Elem mmClass.
+godPartition : Elem mmClass -> Prop.
+godPositiveInfinity : Elem mmClass.

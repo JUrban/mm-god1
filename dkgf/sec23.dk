@@ -1,0 +1,4 @@
+godPermutationSignature : Elem mmClass.
+godEvenPermutations : Elem mmClass.
+godRealSign : Elem mmClass.
+godOrderIsomorphism : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.

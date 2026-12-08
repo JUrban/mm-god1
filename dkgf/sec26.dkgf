@@ -1,0 +1,17 @@
+godGeneratedSubring : "the ring span operation" | $\operatorname{RingSpan}$
+godMultivariatePolynomialRing : "the multivariate polynomial ring" | $\operatorname{mPoly}$
+godMultivariatePowerSeriesRing : "the multivariate power series ring" | $\operatorname{mPwSer}$
+godSubringPolynomialEvaluation : "the multivariate evaluation operation" | $\operatorname{evalSub}$
+godPolynomialVariable : "the polynomial variable operation" | $\operatorname{mVar}$
+godUnivariatePolynomialRing : "the univariate polynomial ring" | $\operatorname{Poly1}$
+godSubringUnivariateEvaluation : "the univariate evaluation operation" | $\operatorname{evalSub1}$
+godUnivariateCoefficients : "the univariate coefficient function" | $\operatorname{coe1}$
+godAlgebraScalarInclusion : "the scalar inclusion map" | $\operatorname{algSc}$
+godUnivariateVariable : "the univariate polynomial variable" | $\operatorname{var1}$
+godIntegralElements : "the integral element operation" | $\operatorname{IntgRing}$
+godMonicUnivariatePolynomials : $\operatorname{Monic1p}$
+godSubringAlgebra : "the subring algebra operation" | $\operatorname{subringAlg}$
+godUnivariateDegree : "the polynomial degree operation" | $\operatorname{deg1}$
+godAlgebraicNumbers : $\mathbb{A}$
+godPolynomialFunctions : "the polynomial function operation" | $\operatorname{Poly}$
+godZeroPolynomial : "the zero polynomial" | $0_{\mathrm{poly}}$

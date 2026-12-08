@@ -1,0 +1,9 @@
+godUnitaryUnivariatePolynomials : $\operatorname{Unitary}_{1}$
+godPolynomialQuotient : $\operatorname{quot}_{1}$
+godPolynomialRemainder : $\operatorname{rem}_{1}$
+godRelationWellOrders : $\operatorname{WellOrder}(#1,#2)$
+godRelationWellFounded : $\operatorname{WellFounded}(#1,#2)$
+godRelationSetLike : $\operatorname{SetLike}(#1,#2)$
+godRelationPredecessors : $\operatorname{Pred}_{#1,#2}(#3)$
+godPolynomialIdealGenerator : $\operatorname{IGen}_{1}$
+godLeadingCoefficientIdealSequence : $\operatorname{LeadIdealSeq}$

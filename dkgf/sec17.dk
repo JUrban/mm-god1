@@ -1,0 +1,5 @@
+godSubmoduleSumOperation : Elem mmClass.
+godLeftSemiringModules : Elem mmClass.
+godModuleComplement : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godDirectSummand : Elem mmClass -> Elem mmClass -> Prop.
+godModuleProjection : Elem mmClass -> Elem mmClass -> Prop.

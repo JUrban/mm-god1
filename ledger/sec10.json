@@ -1,0 +1,1312 @@
+[
+  {
+    "unit": 10,
+    "span": [
+      195015,
+      195107
+    ],
+    "sha256": "9646a083dc8779c8330ea984723236a7721f4d714706ed1606b4552d6a9aab9b",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Section and subsection headings."
+  },
+  {
+    "unit": 10,
+    "span": [
+      195107,
+      195774
+    ],
+    "sha256": "ea0884312bd499ba0734227d20d9d5cd32decd4c9dcb872b413d59ef2da81359",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "gd-left-module-axioms-are-an-abelian-group-with-unital-distributive-scalar-action",
+      "gd-left-module-scalar-action-is-function-on-ring-and-vector-pairs",
+      "gd-left-module-scalar-action-graph-agrees-with-the-scalar-operation"
+    ],
+    "note": "The additive structure is abelian, and the scalars form a unital ring. The normalized action is a function on exactly the ring carrier by the vector carrier. Its values agree with the scalar action slot. The four equations separately assert ring-product association, both distributions, and unity."
+  },
+  {
+    "unit": 10,
+    "span": [
+      195774,
+      196450
+    ],
+    "sha256": "8701cabef85df5edc59249ec2074c340dd72f4c7dcef461d6bbddd5a9b6ca4c2",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Terminology for the ground ring, scalars and vectors, with historical notation commentary."
+  },
+  {
+    "unit": 10,
+    "span": [
+      196450,
+      196749
+    ],
+    "sha256": "7c686cc43043723b0195791d29129d33a4e8bc450c05e43aef80e55e971c4e28",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "gd-left-vector-space-is-module-over-division-ring",
+      "gd-real-vector-space-is-module-over-the-real-field",
+      "gd-complex-vector-space-is-module-over-the-complex-field"
+    ],
+    "note": "A left vector space is a left module with scalar ring in the pinned class of division rings. The fixed real and complex field structures are division rings and give both named specializations."
+  },
+  {
+    "unit": 10,
+    "span": [
+      196749,
+      197320
+    ],
+    "sha256": "10dbd2f92dad635491e64829de25a0dd50df3b2d804a64e2bfd672407ae3ce26",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Discussion of applications and later examples."
+  },
+  {
+    "unit": 10,
+    "span": [
+      197320,
+      197965
+    ],
+    "sha256": "610199d59f32ca7a8a810dcf4b09e9105d70895aa1f0933a78f1230eedb513e2",
+    "kind": "proof",
+    "status": "checked",
+    "labels": [
+      "gd-scaling-zero-plus-vector-gives-scaling-zero-plus-scaled-vector",
+      "gd-every-scalar-times-zero-vector-is-zero-by-cancellation",
+      "gd-zero-scalar-times-vector-plus-unity-times-vector-is-unity-times-vector",
+      "gd-zero-scalar-times-every-vector-is-zero-by-cancellation"
+    ],
+    "note": "Read x=M as membership. The first distributive calculation expands scaling zero plus a vector, and the resulting equation cancels the common scaled vector. The second distributes the sum of zero and unity in the ring, substitutes the unity action, and cancels the vector. The two claims hold for every typed vector or scalar respectively.",
+    "proof_steps": {
+      "gd-scaling-zero-plus-vector-gives-scaling-zero-plus-scaled-vector": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "qed"
+      ],
+      "gd-every-scalar-times-zero-vector-is-zero-by-cancellation": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "qed"
+      ],
+      "gd-zero-scalar-times-vector-plus-unity-times-vector-is-unity-times-vector": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "qed"
+      ],
+      "gd-zero-scalar-times-every-vector-is-zero-by-cancellation": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "qed"
+      ]
+    }
+  },
+  {
+    "unit": 10,
+    "span": [
+      197965,
+      198064
+    ],
+    "sha256": "9e210b314243ae7832f522dd7896f4fd2dc428871335cd4902f23805db900686",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Notation convention for subsequent source proofs."
+  },
+  {
+    "unit": 10,
+    "span": [
+      198064,
+      198526
+    ],
+    "sha256": "5dc1d29a47be39c6ec4f8342a8879c578b0755de93adf0293d8b34eb9fa0215c",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "df-gd-right-module",
+      "gd-right-scalar-action-is-function-on-vector-and-ring-pairs",
+      "gd-right-scalar-action-graph-agrees-with-the-scalar-operation"
+    ],
+    "note": "The additive structure is abelian, the scalars form a unital ring, and the right action is a function on vector by scalar pairs. Its values agree with the right operation. The defining equations check closure, the two distributions, the right association and right unity. The bound scalars in the association are ordered to match the opposite-ring proof. The raw definition is used in the two conversion directions and tested on the regular real-field module."
+  },
+  {
+    "unit": 10,
+    "span": [
+      198526,
+      198968
+    ],
+    "sha256": "a341126f77f076bd426659dc7f0b50f657e03f04328a822b5235944a451e56a7",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-right-module-is-left-module-after-reversing-ring-and-action",
+      "gd-over-commutative-ring-transposing-action-alone-switches-module-side"
+    ],
+    "note": "The two right-action arguments reverse order when passing to the opposite ring. For a commutative scalar ring it suffices to transpose the action slot alone."
+  },
+  {
+    "unit": 10,
+    "span": [
+      198968,
+      199075
+    ],
+    "sha256": "5c42a97275d6e3fc701bf3dafadafbcbf1bb81f01d129e0330851b9432e07fc9",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Transition to the examples and following subsection heading."
+  },
+  {
+    "unit": 10,
+    "span": [
+      199075,
+      199869
+    ],
+    "sha256": "eeb4ab1359d25f54b4a889369234e19d190c93c65e74b05bab6beb98238d3b00",
+    "kind": "example",
+    "status": "checked",
+    "labels": [
+      "gd-finite-cartesian-power-of-ring-is-left-module-with-ring-scalars",
+      "gd-finite-cartesian-module-addition-adds-ring-coordinates",
+      "gd-finite-cartesian-module-left-scaling-multiplies-ring-coordinates-on-left"
+    ],
+    "note": "For a finite index set the free coefficient module has the full scalar power as its carrier. It keeps the chosen scalar ring. Addition applies ring addition coordinatewise and a scalar acts by left multiplication on each coordinate. This is the finite power needed in §12.2, including the zero-dimensional extension proved in §11."
+  },
+  {
+    "unit": 10,
+    "span": [
+      199869,
+      199998
+    ],
+    "sha256": "b234e0f83c9a2b4136d0fcb7bbb02ff6fb9addadb38f2e289e2f1de8e918b0de",
+    "kind": "example",
+    "status": "pending",
+    "labels": [],
+    "note": "The one-coordinate module agrees with the regular left scalar module by its sole coordinate."
+  },
+  {
+    "unit": 10,
+    "span": [
+      199998,
+      200441
+    ],
+    "sha256": "135fb07d5990af4858981821a058dcc321f638bc341f90e4348142972c30c8de",
+    "kind": "example",
+    "status": "checked",
+    "labels": [
+      "gd-finite-cartesian-power-of-ring-is-right-module-with-ring-scalars",
+      "gd-right-coordinate-reversal-has-opposite-ring-scalars",
+      "gd-finite-right-coordinate-module-addition-is-coordinatewise",
+      "gd-finite-right-coordinate-module-scales-each-coordinate-on-the-right",
+      "gd-one-coordinate-integer-power-is-a-right-module-over-the-integers",
+      "df-gd-right-coordinate"
+    ],
+    "note": "The right coordinate power is the finite free module over the opposite ring with its scalar slot reset to the original ring and its action transposed. It has the full function power as its vector carrier, adds coordinates in the original ring, and scales each coordinate by multiplication on the right. The integer one-coordinate instance checks the definition. This construction is needed for the main matrix correspondence in §12.3."
+  },
+  {
+    "unit": 10,
+    "span": [
+      200441,
+      201289
+    ],
+    "sha256": "49d4481494ebe6f99cad9a4f97a18101c39716c0bed3de570152e8b492909cd1",
+    "kind": "example",
+    "status": "pending",
+    "labels": [],
+    "note": "The usual three-dimensional real vectors form a real vector space in an orthonormal coordinate frame. The sum is the parallelogram construction and scalar action is the stated signed dilation."
+  },
+  {
+    "unit": 10,
+    "span": [
+      201289,
+      201753
+    ],
+    "sha256": "1ec8ac7ee7be0f367fe4cb2f1ca0124fc596b73c1c6927c4ccd58e22348eeab3",
+    "kind": "example",
+    "status": "pending",
+    "labels": [],
+    "note": "In fixed plane coordinates the rational vectors are closed under addition and rational scaling and form a rational vector space. The printed lambda x in Q refers to the coordinate vector remaining in M."
+  },
+  {
+    "unit": 10,
+    "span": [
+      201753,
+      202574
+    ],
+    "sha256": "2459822e39778f0f2788da7af799935c8201a77b6735da1d6e3480112ccf050d",
+    "kind": "example",
+    "status": "checked",
+    "labels": [
+      "gd-pointwise-function-power-of-left-module-has-all-functions-and-same-ring-scalars",
+      "gd-sum-in-function-power-is-pointwise-addition-graph",
+      "gd-addition-of-functions-evaluates-to-addition-of-their-values",
+      "gd-scaling-in-function-power-is-pointwise-scaling-graph",
+      "gd-function-scaling-evaluates-to-scaling-of-its-values",
+      "gd-zero-of-pointwise-function-power-is-the-constant-zero-graph",
+      "gd-additive-inverse-in-function-power-is-composition-with-target-inverse"
+    ],
+    "note": "The pinned structure power has all functions from the index set to the target carrier as its carrier and has the target scalar ring. Addition and scaling are pointwise, with the stated evaluation laws. The zero and inverse graphs give the two subgroup operations needed in §13. This holds for every index set, including the empty set."
+  },
+  {
+    "unit": 10,
+    "span": [
+      202574,
+      202865
+    ],
+    "sha256": "de186bbf2cb1b4f39741d826d6c0e04cf2f1b0e097aac88c13ddd99b9bbdbac7",
+    "kind": "example",
+    "status": "pending",
+    "labels": [],
+    "note": "Identification of the special scalar function space with the finite coordinate power. Independent example detail deferred."
+  },
+  {
+    "unit": 10,
+    "span": [
+      202865,
+      204037
+    ],
+    "sha256": "8025af49c272bf0f4ff4674b105f1fb5c61e3bfc0228999a7af8c2dec5b13e57",
+    "kind": "example",
+    "status": "pending",
+    "labels": [],
+    "note": "Integer multiplication from the additive abelian group uses the positive fold, zero and negative inverse. This is a left integer module and every left integer module has this action."
+  },
+  {
+    "unit": 10,
+    "span": [
+      204037,
+      204935
+    ],
+    "sha256": "1622963613a28006b1977004ba2df91108ad62bac37ef7a9b235895d1efc9ee7",
+    "kind": "example",
+    "status": "pending",
+    "labels": [],
+    "note": "A unital subring acts by left multiplication on the ambient commutative additive group. Apply to the pinned real, rational and complex field restrictions."
+  },
+  {
+    "unit": 10,
+    "span": [
+      204935,
+      206088
+    ],
+    "sha256": "04718d4dcb6576df2b3c5b760b89402194ef2b81f704ec0fb8566af15642f9c8",
+    "kind": "example",
+    "status": "pending",
+    "labels": [],
+    "note": "The globally continuous real functions form a real vector space under pointwise operations. The later variants mention continuity at one point and differentiability and continuous second derivatives."
+  },
+  {
+    "unit": 10,
+    "span": [
+      206088,
+      206131
+    ],
+    "sha256": "745f5d0afefc103edb6543f009bfda43ea5a97141fec1f16e19d62a17a6e9032",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Subsection heading."
+  },
+  {
+    "unit": 10,
+    "span": [
+      206131,
+      206465
+    ],
+    "sha256": "bdcfd4f441c3265e23050c47c3281e00b0a6a6afa49fa79146a1a650e28c40fc",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "gd-submodule-is-additive-subgroup-closed-under-scalar-multiplication"
+    ],
+    "note": "An additive subgroup of the module is a submodule exactly when every scalar from the whole ring sends each of its members back into it."
+  },
+  {
+    "unit": 10,
+    "span": [
+      206465,
+      206800
+    ],
+    "sha256": "632e4a0d1358aa577f6491e7899989f52dc77ef41e4150ba6401d9fe6a5c59bb",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-submodule-iff-nonempty-subset-closed-under-two-term-scalar-linear-combinations"
+    ],
+    "note": "The criterion requires a nonempty subset and universal closure under sums of two scalar multiples over the whole ring. The forward implication uses scalar and subgroup addition closure."
+  },
+  {
+    "unit": 10,
+    "span": [
+      206800,
+      207098
+    ],
+    "sha256": "59248353a9eeaff85746b54290468dfe36fbeaaf3973d255affaf510c63c8c04",
+    "kind": "proof",
+    "status": "checked",
+    "labels": [
+      "gd-negative-unity-times-vector-is-additive-negative",
+      "gd-linear-combination-closure-implies-both-submodule-axioms"
+    ],
+    "note": "Setting the second coefficient to zero gives scalar closure. Taking coefficients one and minus one gives additive difference closure. The minus-one scalar law follows by distributing the sum of one and minus one, then using the zero and unity actions and additive cancellation.",
+    "proof_steps": {
+      "gd-negative-unity-times-vector-is-additive-negative": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "qed"
+      ],
+      "gd-linear-combination-closure-implies-both-submodule-axioms": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113",
+        "114",
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129",
+        "130",
+        "131",
+        "132",
+        "133",
+        "134",
+        "135",
+        "136",
+        "137",
+        "138",
+        "139",
+        "140",
+        "141",
+        "142",
+        "143",
+        "144",
+        "145",
+        "146",
+        "147",
+        "148",
+        "149",
+        "150",
+        "151",
+        "152",
+        "153",
+        "154",
+        "155",
+        "156",
+        "157",
+        "158",
+        "159",
+        "160",
+        "161",
+        "162",
+        "163",
+        "164",
+        "165",
+        "166",
+        "167",
+        "168",
+        "169",
+        "170",
+        "171",
+        "172",
+        "173",
+        "174",
+        "175",
+        "176",
+        "qed"
+      ]
+    }
+  },
+  {
+    "unit": 10,
+    "span": [
+      207098,
+      207207
+    ],
+    "sha256": "6d2a231a06a6589bde1e5667b649e5e54468374f9a453be107a61a7d265960d1",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-whole-module-and-zero-singleton-are-submodules",
+      "gd-whole-and-zero-submodules-are-distinct-exactly-when-a-vector-is-nonzero"
+    ],
+    "note": "The whole carrier and the singleton of the additive zero are submodules. They are distinct exactly when a vector differs from zero. The zero module has one submodule, so the printed claim of at least two needs this condition."
+  },
+  {
+    "unit": 10,
+    "span": [
+      207207,
+      207722
+    ],
+    "sha256": "0b15313b8b0656b42a47bc2b8eecbc05eff7acdcf243e812cead07f24ab4eb50",
+    "kind": "proof",
+    "status": "checked",
+    "labels": [
+      "gd-restriction-to-submodule-has-inherited-left-module-structure"
+    ],
+    "note": "The restriction to the submodule retains the ambient scalar ring and restricts the inherited operations. Its bundled structure is a left module.",
+    "proof_steps": {
+      "gd-restriction-to-submodule-has-inherited-left-module-structure": [
+        "50",
+        "51",
+        "qed"
+      ]
+    }
+  },
+  {
+    "unit": 10,
+    "span": [
+      207722,
+      207816
+    ],
+    "sha256": "edeff6e6660b052ce6650ecf4abc238924a021a1cb1d6f0fdd4d4e958be0cac4",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "gd-submodule-of-left-vector-space-is-a-left-vector-space"
+    ],
+    "note": "The module restriction inherits the same division ring of scalars and is a left vector space."
+  },
+  {
+    "unit": 10,
+    "span": [
+      207816,
+      208219
+    ],
+    "sha256": "af234729cccb766cc578cdeea480c2eb6294b90cce2fbbd0a395267f65f2284e",
+    "kind": "example",
+    "status": "pending",
+    "labels": [],
+    "note": "A three-dimensional real vector space has exactly the zero, line, plane and whole-space subspaces. Requires the dimension argument developed later."
+  },
+  {
+    "unit": 10,
+    "span": [
+      208219,
+      208538
+    ],
+    "sha256": "336e68ae3c666fabbde41655b4189862bc9e76ee7dea6cf39c153c35a5127604",
+    "kind": "example",
+    "status": "checked",
+    "labels": [
+      "lidlval"
+    ],
+    "note": "The left ideals of the ring are exactly the left submodules of its regular module. The pinned lidlval assertion is this equality of families. This example supplies the identification used in §18.2 at [404694,405137]."
+  },
+  {
+    "unit": 10,
+    "span": [
+      208538,
+      208855
+    ],
+    "sha256": "c79960c4fa78220d0ef26da4bcb7d2e83241ceb0164cc481b267f31a99c0c5f7",
+    "kind": "example",
+    "status": "pending",
+    "labels": [],
+    "note": "The submodules of the integer module on an abelian group are precisely its additive subgroups, using closure under integer powers."
+  },
+  {
+    "unit": 10,
+    "span": [
+      208855,
+      208895
+    ],
+    "sha256": "ebc83c8292dd2bb7e32d07823a9c417ff8b688a7c87316eeb138986f79902dac",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Introduction to Theorem 1."
+  },
+  {
+    "unit": 10,
+    "span": [
+      208895,
+      209391
+    ],
+    "sha256": "4bb7e4bc3459cb936a882a7e72eb92ea1aaea52dfa109dea200688d6f45cfd8d",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-indexed-relative-intersection-of-submodules-is-submodule",
+      "gd-nonempty-indexed-directed-union-of-submodules-is-submodule"
+    ],
+    "note": "The intersection is relative to the module carrier, so the empty family gives the whole carrier. The union requires a nonempty index family and the stated pairwise upper-index condition. Both constructions give submodules."
+  },
+  {
+    "unit": 10,
+    "span": [
+      209391,
+      209505
+    ],
+    "sha256": "e6c7a78618c4f314c437f3509f42f6249a30138e44ba3fb55671fe382b644cb1",
+    "kind": "proof",
+    "status": "checked",
+    "labels": [
+      "gd-nonempty-indexed-directed-union-of-submodules-is-submodule",
+      "gd-indexed-relative-intersection-of-submodules-is-submodule"
+    ],
+    "note": "Apply the verified §7 subgroup results to the additive groups. The scalar multiple of a common member is again in each term of an intersection. In a union, the scalar multiple stays in the same term as the original member. Directedness gives the additive subgroup condition.",
+    "proof_steps": {
+      "gd-nonempty-indexed-directed-union-of-submodules-is-submodule": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113",
+        "114",
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125",
+        "qed"
+      ],
+      "gd-indexed-relative-intersection-of-submodules-is-submodule": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113",
+        "114",
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "qed"
+      ]
+    }
+  },
+  {
+    "unit": 10,
+    "span": [
+      209505,
+      209692
+    ],
+    "sha256": "438e7d4b569567bd655ad3f0b41baa3c7ee3b72f219416117af9a47dec2b0f8b",
+    "kind": "example",
+    "status": "pending",
+    "labels": [],
+    "note": "The union of two distinct lines through the origin in the real plane is not a vector subspace. Use the sum of distinct directions."
+  },
+  {
+    "unit": 10,
+    "span": [
+      209692,
+      209740
+    ],
+    "sha256": "e2949e47c4a3d8a2bb120535ee0212669ae058c7b1c5f49f7465015c1e264bb8",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Subsection heading."
+  },
+  {
+    "unit": 10,
+    "span": [
+      209740,
+      210918
+    ],
+    "sha256": "dca8028c881d3d0f6c40337313ed2a75235ac1040cd051e3a91a658a2b187344",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "gd-opposite-ring-has-same-carrier-and-addition",
+      "gd-opposite-ring-multiplication-reverses-the-factors"
+    ],
+    "note": "The opposite ring keeps the carrier and addition and reverses the two factors of multiplication. The footnote describes when the chapter is needed."
+  },
+  {
+    "unit": 10,
+    "span": [
+      210645,
+      210828
+    ],
+    "sha256": "8b5b33afed5d8dbd4e2f3ce40f61e562d816bfd9709dfc3b9d3e6d57f2285c14",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "The footnote identifies the later use of opposite rings at the end of §16."
+  },
+  {
+    "unit": 10,
+    "span": [
+      210918,
+      211144
+    ],
+    "sha256": "f67df7a089efc6f10c262fcaac5c2cab9f4fbfc025d78ecac223ca56c8256392",
+    "kind": "proof",
+    "status": "checked",
+    "labels": [
+      "gd-opposite-of-a-ring-is-a-ring",
+      "gd-opposite-ring-has-same-unit",
+      "gd-opposite-ring-right-distribution-is-original-left-distribution"
+    ],
+    "note": "The opposite ring construction gives a unital ring with the same unity. Substituting the reverse product on both sides turns the displayed right distributive law into the original left distributive law.",
+    "proof_steps": {
+      "gd-opposite-of-a-ring-is-a-ring": [
+        "50",
+        "qed"
+      ],
+      "gd-opposite-ring-has-same-unit": [
+        "50",
+        "51",
+        "qed"
+      ],
+      "gd-opposite-ring-right-distribution-is-original-left-distribution": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "qed"
+      ]
+    }
+  },
+  {
+    "unit": 10,
+    "span": [
+      211144,
+      211332
+    ],
+    "sha256": "3d01ebefa95f5de3da54c5fb75c407d240b5a59c049ba44e8f8e23b67465b552",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-commutative-ring-and-its-opposite-have-the-same-products"
+    ],
+    "note": "The opposite ring has the same carrier and addition, and commutativity gives the same ordered product for all carrier elements. Agreement of the operations is the equality of ring laws used here."
+  },
+  {
+    "unit": 10,
+    "span": [
+      211332,
+      212085
+    ],
+    "sha256": "5ec543922ee32cf4eda128f16c8635f1b5b5214916c9fa16882bbc4ab91cd6ad",
+    "kind": "proof",
+    "status": "checked",
+    "labels": [
+      "df-gd-module-flip",
+      "gd-switching-module-side-preserves-vector-carrier-and-addition",
+      "gd-switching-module-side-replaces-scalar-ring-with-its-opposite",
+      "gd-switching-module-side-transposes-scalar-action",
+      "gd-left-action-associativity-over-opposite-ring-is-right-action-associativity",
+      "gd-right-module-is-left-module-after-reversing-ring-and-action"
+    ],
+    "note": "Keep the same vector carrier and addition, replace the scalar ring with its opposite, and transpose the scalar action. In each distributive equation the left action becomes the right action and the corresponding additions agree. The reversed scalar product gives x times mu lambda, and the nested action gives x times mu then lambda. The unchanged unit gives the last equation. Reversing the equivalences proves the converse on these data.",
+    "proof_steps": {
+      "gd-switching-module-side-preserves-vector-carrier-and-addition": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "qed"
+      ],
+      "gd-switching-module-side-replaces-scalar-ring-with-its-opposite": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "qed"
+      ],
+      "gd-switching-module-side-transposes-scalar-action": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "qed"
+      ],
+      "gd-left-action-associativity-over-opposite-ring-is-right-action-associativity": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "qed"
+      ],
+      "gd-right-module-is-left-module-after-reversing-ring-and-action": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113",
+        "114",
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129",
+        "130",
+        "131",
+        "132",
+        "133",
+        "134",
+        "135",
+        "136",
+        "137",
+        "138",
+        "139",
+        "140",
+        "141",
+        "142",
+        "143",
+        "144",
+        "145",
+        "146",
+        "147",
+        "148",
+        "149",
+        "150",
+        "151",
+        "152",
+        "153",
+        "154",
+        "155",
+        "156",
+        "157",
+        "158",
+        "159",
+        "160",
+        "161",
+        "162",
+        "163",
+        "164",
+        "165",
+        "166",
+        "167",
+        "168",
+        "169",
+        "170",
+        "171",
+        "172",
+        "173",
+        "174",
+        "175",
+        "176",
+        "177",
+        "178",
+        "179",
+        "qed"
+      ]
+    }
+  },
+  {
+    "unit": 10,
+    "span": [
+      212085,
+      212715
+    ],
+    "sha256": "6a26eb46172acad73b53829bdb4ac1fd721960239e141e0bb6ab8506c909ca29",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-left-module-is-right-module-after-reversing-ring-and-action",
+      "gd-over-commutative-ring-transposing-action-alone-switches-module-side"
+    ],
+    "note": "Applying the reversal twice gives the original carriers and pointwise laws, so it identifies left modules with right modules over the opposite ring in both directions. Over a commutative ring it suffices to transpose the action while keeping the identical scalar ring slot."
+  },
+  {
+    "unit": 10,
+    "span": [
+      212715,
+      212767
+    ],
+    "sha256": "0fc537aee641cf6f47a17d52aa9d9f920991d8794a8ebc75fc6b73760de317e9",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "The exercises shared with this chapter are printed at the end of §11."
+  }
+]

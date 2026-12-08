@@ -1,0 +1,137 @@
+godGroup : "#1 is a group" | $\\operatorname{Group}(#1)$
+godAbelian : "#1 is an abelian group" | $\\operatorname{Abelian}(#1)$
+godGroups : $\\operatorname{Grp}$
+godGroupOperation : "the group operation on the carrier" | $+_{f}$
+godGroupOperationSlot : $+_{g}$
+godGroupInversion : "the group inversion map" | $-_{g}$
+godStructureIndices : $\\operatorname{ndx}$
+godUnorderedPair : "the unordered pair of #1 and #2" | $\\{#1,#2\\}$
+godLeftOpenInterval : $(,]$
+godExtendedReals : $\\overline{\\mathbb{R}}$
+godFiniteSets : $\operatorname{Fin}$
+godSymmetricDifference : $#1\mathbin{\triangle} #2$
+godEquinumerosity : $\approx$
+godCardinalDomination : $\preccurlyeq$
+godCardinal : $\operatorname{card}$
+godFiniteCardinality : $\#$
+godResidueRing : $\operatorname{ResidueRing}$
+godIntegerRingHomomorphism : $\operatorname{ZRHom}$
+godCommutativeRings : $\operatorname{CRing}$
+godRings : $\operatorname{Ring}$
+godOrdinals : $\operatorname{On}$
+godOmega : $\omega$
+godSymmetricGroup : $\operatorname{Sym}$
+godFactorial : $!$
+godStructureRestriction : $\upharpoonright_{\mathrm{s}}$
+godTriple : $\{#1,#2,#3\}$
+godDecimal : $#1#2$
+godFour : $4$
+godFive : $5$
+godSix : $6$
+godSeven : $7$
+godEight : $8$
+godNine : $9$
+godRealField : $\operatorname{RRfld}$
+godComplexField : $\operatorname{CCfld}$
+godIntegerRing : $\operatorname{ZZring}$
+godFields : $\operatorname{Field}$
+godDivisionRings : $\operatorname{DivRing}$
+godStructurePower : $\operatorname{Power}$
+godStructureProduct : $\operatorname{Xs}$
+godAbelianGroups : $\operatorname{Abel}$
+godMonoids : $\operatorname{Mnd}$
+godScalar : $\operatorname{Scalar}$
+godFirstProjection : $\operatorname{fst}$
+godSecondProjection : $\operatorname{snd}$
+godPointwiseOperation : $\operatorname{Pointwise}(#1)$
+godIsRelation : $\operatorname{Rel}(#1)$
+godSubgroups : $\operatorname{SubGrp}$
+godGroupDifference : $-_{\mathrm{diff}}$
+godGroupHomomorphisms : $\operatorname{GrpHom}$
+godIntegerRemainder : $\bmod$
+godFloor : $\operatorname{floor}$
+godIntegerGroupMultiple : $\operatorname{IntMult}$
+godGeometryDistance : $\operatorname{dist}$
+godNumericPower : $\operatorname{pow}$
+godFamilyIntersection : $\bigcap #1$
+godIsometries : $\operatorname{Ismt}$
+godMatrices : $\operatorname{Mat}$
+godMatrixDeterminant : $\operatorname{det}$
+godMultiplicativeStructure : $\operatorname{mulGrp}$
+godRingMultiplication : $\cdot_{r}$
+godRealEuclideanSpace : $\mathbb{R}^{\wedge}$
+godSquareRoot : $\operatorname{sqrt}$
+godGroupSum : $\operatorname{gsum}$
+godImage : $#1[#2]$
+godFiniteLcm : $\operatorname{lcm}$
+godLeftModules : $\operatorname{LMod}$
+godLinearSpan : $\operatorname{LSpan}$
+godLinearSubspaces : $\operatorname{LSubSp}$
+godRingAsModule : $\operatorname{RingModule}$
+godScalarMultiplication : $\cdot_{\mathrm{s}}$
+godAlgebraicClosureSystems : $\operatorname{ACS}$
+godCentralizer : $\operatorname{Cent}$
+godCyclicGroups : $\operatorname{CycGrp}$
+godMooreClosure : $\operatorname{cl}$
+godMooreFamilies : $\operatorname{Moore}$
+godWordConcatenation : $\mathbin{+\!+}$
+godRationalDenominator : "the denominator function" | $\operatorname{denom}$
+godFreeLeftModule : $\operatorname{freeLMod}$
+godFiniteSupport : $\operatorname{finSupp}$
+godGroupIsomorphisms : $\operatorname{GrpIso}$
+godMonoidHomomorphisms : $\operatorname{MndHom}$
+godRationalNumerator : "the numerator function" | $\operatorname{numer}$
+godOppositeGroup : "opposite group" | $\operatorname{oppG}$
+godWordReversal : $\operatorname{reverse}$
+godOneLetterWord : "the singleton sequence of #1" | $\langle #1\rangle_{\mathrm{word}}$
+godSubmonoids : $\operatorname{SubMnd}$
+godSubrings : $\operatorname{SubRing}$
+godRingUnit : $1_{r}$
+godCoordinateUnits : $\operatorname{unitVec}$
+godWords : $\operatorname{Word}(#1)$
+godIntegerModule : $\operatorname{ZMod}$
+godFinitelyGenerated : "#1 has a finite generating set" | $\operatorname{FinitelyGenerated}(#1)$
+godGenerates : "#2 generates #1" | $\operatorname{Generates}(#1,#2)$
+godTwoElementSubsets : $\operatorname{TwoSubsets}$
+godPermutationSwap : $\operatorname{Trsp}$
+godEquivalenceClass : $[#1]_{#2}$
+godNormalSubgroups : $\operatorname{NrmSubGrp}$
+godGroupCosetRelation : $\mathbin{\sim_{\mathrm{coset}}}$
+godQuotientSet : $#1/#2$
+godQuotientStructure : $\mathbin{/_{s}}$
+godUnionOfFamily : $\bigcup #1$
+godEquivalenceRelation : "#1 is an equivalence relation on #2" | $\operatorname{EquivRel}(#1,#2)$
+godElementOrder : $\operatorname{ord}$
+godRealExponentiation : $\operatorname{pow}$
+godGroupIsomorphismRelation : $\cong_{\mathrm{grp}}$
+godNaturalLogarithm : "the natural logarithm" | $\log$
+godGroupActions : $\operatorname{GrpAct}$
+godOrdinalOne : $1_{\mathrm{ord}}$
+godPrimeNumbers : $\operatorname{Prime}$
+godBinaryProductOfStructures : $\mathop{\times}_{\mathrm{str}}$
+godStructureImage : $\mathop{\mathrm{image}}_{\mathrm{str}}$
+godCenter : $\operatorname{Center}$
+godTranspose : $#1^{\mathsf{T}}$
+godAssociativeAlgebras : $\operatorname{AssAlg}$
+godCurry : $\operatorname{curry}(#1)$
+godLinearlyIndependentFamily : $\operatorname{LIndF}$
+godMatrixVectorMultiplication : $\operatorname{maVecMul}$
+godRingUnits : $\operatorname{Unit}$
+godComplexConjugation : $\operatorname{conj}$
+godSubcomplexPreHilbertSpaces : $\operatorname{CPreHil}$
+godInnerProduct : $\operatorname{ip}$
+godNormedGroups : $\operatorname{NrmGrp}$
+godNorm : $\operatorname{norm}$
+godPreHilbertSpaces : $\operatorname{PreHil}$
+godMatrixMultiplication : $\operatorname{maMul}$
+godOrderedTriple : $\langle #1, #2, #3 \rangle$
+godToSubcomplexPreHilbertSpace : $\operatorname{toCPreHil}$
+godLeftVectorSpaces : $\operatorname{LVec}$
+godPrimePowerGroupRelation : $\operatorname{pGrp}$
+godCommutativeMonoids : $\operatorname{CMnd}$
+godFunctionIterates : $\operatorname{IterComp}$
+godPrimeValuation : $\operatorname{primeValuation}$
+godGroupExponent : $\operatorname{groupExponent}$
+godInternalDirectProduct : $\operatorname{internalProduct}$
+godPartition : $\operatorname{Prt}(#1)$
+godPositiveInfinity : $+\infty$

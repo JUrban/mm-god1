@@ -1,0 +1,2 @@
+godMultilinear : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godClassSubstitution : Elem mmClass -> (Elem mmSet -> Elem mmClass) -> Elem mmClass.

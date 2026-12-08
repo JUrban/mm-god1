@@ -4,8 +4,14 @@ mmLift : $#1$
 mmEqual : Eq_Adj2 | Eq_Compar
 mmMember : element_Noun2 | element_Compar
 mmSubset : subseteq_Noun2 | subseteq_Compar
-mmUnion : union_FunC | union_Oper2
+mmUnion : union_FunC | $\left(#1\cup#2\right)$
 mmIntersection : intersection_FunC | intersection_Oper2
+mmPowerSet : $\mathcal{P}(#1)$
+mmDifference : $#1\setminus #2$
+mmDomain : $\operatorname{dom}(#1)$
+mmRange : $\operatorname{ran}(#1)$
+mmFunctional : $\operatorname{Fun}(#1)$
+mmClassIf : $\operatorname{if}(#1,#2,#3)$
 mmEmpty : emptyset_Name | emptyset_Const
 mmUniverse : universeset_Name | universeset_Const
 mmValue : "the value of #1 at #2" | $#1(#2)$
@@ -13,3 +19,15 @@ mmBinary : "the value of #1 at #2 and #3" | $#2 \mathbin{#1} #3$
 mmPair : "the ordered pair of #1 and #2" | $\langle #1,#2\rangle$
 mmProduct : cartesian_FunC | cartesian_Oper2
 mmMap : "#1 is a function from #2 to #3" | $#1 : #2 \longrightarrow #3$
+mmMapsTo : $\operatorname{MapOn}(#1,#2)$
+mmMapGraph : $\operatorname{Graph}(#1,#2,#3)$
+mmBinaryMapGraph : $\operatorname{BinaryGraph}(#1,#2)$
+mmDescribe : $\iota(#1)$
+mmClassOf : $\operatorname{ClassOf}(#1)$
+mmPairClassOf : $\operatorname{ClassOfPairs}(#1)$
+mmIndexedProduct : $\operatorname{IndexedProduct}(#1,#2)$
+mmIndexedSum : $\operatorname{Sum}(#1,#2)$
+mmIndexedNumericProduct : $\operatorname{Product}(#1,#2)$
+mmIndexedIntersection : $\operatorname{IndexedIntersection}(#1,#2)$
+mmIndexedUnion : $\operatorname{IndexedUnion}(#1,#2)$
+mmDisjointFamily : $\operatorname{DisjointFamily}(#1,#2)$

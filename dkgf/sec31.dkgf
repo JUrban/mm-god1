@@ -1,0 +1,10 @@
+godHighestCommonFactor : "#3 is a highest common factor of #2 in #1" | $\operatorname{Hcf}_{#1}(#2,#3)$
+godCoprimeTuple : "#2 is coprime in #1" | $\operatorname{Coprime}_{#1}(#2)$
+godLeastCommonMultiple : "#3 is a least common multiple of #2 in #1" | $\operatorname{Lcm}_{#1}(#2,#3)$
+godRingIrreducibles : $\operatorname{Irred}$
+godWordPrefix : $\operatorname{prefix}$
+godWordLastSymbol : $\operatorname{last}$
+godRingPrimeElements : $\operatorname{RPrime}$
+godPrimeExponent : "the exponent of #4 in #3" | $v_{#4}^{#1,#2}(#3)$
+godIndicatorFunction : $\operatorname{Ind}$
+godFractionPrimeExponent : "the exponent of #4 in #3" | $v_{#4}^{\mathrm{Frac}(#1),#2}(#3)$

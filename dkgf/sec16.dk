@@ -1,0 +1,6 @@
+godRightModuleDual : Elem mmClass -> Elem mmClass.
+godDualChart : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godBidualMap : Elem mmClass -> Elem mmClass.
+godOrdinalRecursion : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godOrdinalSuccessor : Elem mmClass -> Elem mmClass.
+godHomTranspose : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.

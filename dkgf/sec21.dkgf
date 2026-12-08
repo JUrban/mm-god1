@@ -1,0 +1,2 @@
+godMultilinear : "the multilinear space from #2 to #3 for #1" | $\mathscr{L}_{#1}(#2;#3)$
+godClassSubstitution : $\operatorname{ClassSubstitution}(#1,#2)$

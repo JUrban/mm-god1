@@ -1,0 +1,793 @@
+[
+  {
+    "unit": 6,
+    "span": [
+      3051,
+      3154
+    ],
+    "sha256": "6c86ced144425ab5a841b31dd39888328b364065334c2af2ed8776769dba9f85",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Section and subsection headings."
+  },
+  {
+    "unit": 6,
+    "span": [
+      3154,
+      3503
+    ],
+    "sha256": "fda70ff53aad9e96e7774105a3243c6c3ac445d933f5f92004bf74bcb72aec04",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "df-gd-law",
+      "gd-lawcl"
+    ],
+    "note": "The carrier B is a set. The entire domain of F is B × B, and every value lies in B. The closure inference also records the pointwise description; the empty carrier is allowed."
+  },
+  {
+    "unit": 6,
+    "span": [
+      3504,
+      3769
+    ],
+    "sha256": "5a405f6d395c3d51252a103b09b897410d6bd357b76deb3fe170c13808004ee8",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Conventions for writing a binary operation. The Metamath operation value ( A F C ) stands for the book’s operation symbol."
+  },
+  {
+    "unit": 6,
+    "span": [
+      3770,
+      3967
+    ],
+    "sha256": "391a4b1f4bdb87acee5ead259bd82965433fdc0c64c4695997321c73f9dd7bec",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "df-gd-assoc",
+      "gd-assoc-value",
+      "gd-assoc-imp"
+    ],
+    "note": "The law and its carrier are fixed by the surrounding text. The predicate shows the displayed equation, in its printed orientation, for each ordered triple in the carrier."
+  },
+  {
+    "unit": 6,
+    "span": [
+      3968,
+      4183
+    ],
+    "sha256": "eca41bf6149bf97f5434f45d497444ec803e41cdab48d3ebc53291e2900c1219",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "gd-fold-start",
+      "gd-fold-step"
+    ],
+    "note": "The value of set.mm’s sequence builder at index 1 is the first entry. The successor equation combines the previous result on the left with the next entry on the right. This is the book’s recursion with the singleton convention."
+  },
+  {
+    "unit": 6,
+    "span": [
+      4183,
+      4429
+    ],
+    "sha256": "94ca487d5f07a20abc37bd6a4373fc7706e6e4e38906a83e39160c1c00bc8a6b",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-fold-split"
+    ],
+    "note": "The whole fold from 1 to N is the operation applied to folds from 1 to M and M + 1 to N. Under M ≥ 1 and N ≥ M + 1 both folds are nonempty. This corrects the printed p ≤ n to p < n before an identity is assumed. The proof uses set.mm’s interval induction in seqsplit, with closure and associativity proved from the book predicates."
+  },
+  {
+    "unit": 6,
+    "span": [
+      4429,
+      4730
+    ],
+    "sha256": "6f8c0f4f99e1c4f0fe2efec3fccdaf755b39a21a464b0db3fb79c1615a939942",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "df-gd-pow",
+      "gd-pow-start",
+      "gd-pow-step"
+    ],
+    "note": "The constant family contains the same carrier element at each integer index. Starting from 1 and using the successor law gives the book’s n-fold power for n ≥ 1."
+  },
+  {
+    "unit": 6,
+    "span": [
+      4731,
+      4817
+    ],
+    "sha256": "8942e711456eb542bfa5ec4f664e5d1a25c5c17ec0f437e4711d387efb27c5bf",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-pow-add"
+    ],
+    "note": "M and N lie in the integer tail starting at 1. Split the constant family after M, shift the suffix by M, and identify p+q with q+p using commutativity of integer addition. The binary law itself requires associativity and closure."
+  },
+  {
+    "unit": 6,
+    "span": [
+      4817,
+      5323
+    ],
+    "sha256": "b89d73471766b8f783ecb63ba01b1f7726dd4dba44970d1263ae65635f5aef04",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "df-gd-pow",
+      "gd-pow-start",
+      "gd-pow-step",
+      "gd-pow-add"
+    ],
+    "note": "Reading the same binary law additively makes the positive power an n-fold sum and the power law the equation p x + q x = (p+q) x."
+  },
+  {
+    "unit": 6,
+    "span": [
+      5324,
+      5527
+    ],
+    "sha256": "7c876a5b11457198a77e5b0f32a3125530a9d2dc94594d4d82cb89ed6ee5e05a",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "df-gd-comm",
+      "gd-comm-value",
+      "gd-comm-imp"
+    ],
+    "note": "For both variables in the same carrier, the operation value is invariant under transposition. The law assumption comes from the introductory sentence."
+  },
+  {
+    "unit": 6,
+    "span": [
+      5528,
+      5729
+    ],
+    "sha256": "8d3020e0e00a0438b22fccb6027b8b40e34131a7aeff9b549c8aedf29a37a1db",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Editorial convention about when additive notation will be used."
+  },
+  {
+    "unit": 6,
+    "span": [
+      5730,
+      6416
+    ],
+    "sha256": "bb5345ff0c5938421ac5328394bc95d82f32b4c786fc187231ce521a5376ac10",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-fold-enumeration",
+      "gd-fold-reorder",
+      "gd-fold-closure"
+    ],
+    "note": "Two enumerations are bijections from the same interval 1 through N onto the index set I. The transition permutation is the inverse of the first enumeration composed with the second. The fold is unchanged by this permutation, and the closure lemma puts it in the carrier. N is at least 1 because the present law has no stipulated neutral element. The fraction in line 118 is a corruption of indexed-fold notation."
+  },
+  {
+    "unit": 6,
+    "span": [
+      6417,
+      6669
+    ],
+    "sha256": "0b722e10060271d4ea985fffc14ea53ee6af1f505aa255772605a7ab2c61b4e9",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "gd-fold-enumeration"
+    ],
+    "note": "The product and sum notation are two readings of the fold under enumeration. The same theorem shows that its value is independent of which enumeration is used under the standing associative and commutative assumptions."
+  },
+  {
+    "unit": 6,
+    "span": [
+      6670,
+      6973
+    ],
+    "sha256": "c6ed23b08d815e9c29ee61c4d4c093956b800d99ea041cbf4970ed5da315dceb",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "gd-fold-start",
+      "gd-fold-step",
+      "gd-fold-closure"
+    ],
+    "note": "The index interval is explicitly 1 … N. The forms with upper and lower integer bounds are the book’s two printings of this interval fold."
+  },
+  {
+    "unit": 6,
+    "span": [
+      6974,
+      7699
+    ],
+    "sha256": "bb2221e3ff8c41c8b0af15d723a2151c5a2cf595744f1bff1306280e08bc40ef",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-fold-rows-base",
+      "gd-fold-rows-stepd",
+      "gd-fold-group-rows",
+      "gd-rectangular-fold",
+      "gd-fold-row-columns"
+    ],
+    "note": "For positive numbers of rows and columns, write the family in row-major order. The cuts are iQ, so row i+1 is the interval from iQ+1 through (i+1)Q. The first row supplies the base case, and splitting at each preceding cut gives the induction step. The shift theorem identifies each interval fold with the same row indexed by columns 1 through Q. The flat result uses precisely the entries in the rectangular sum, correcting line 148’s missing column index. Grouping in this order uses associativity; the earlier enumeration theorem covers arbitrary order under commutativity."
+  },
+  {
+    "unit": 6,
+    "span": [
+      7700,
+      7844
+    ],
+    "sha256": "61553460eae10d6141f4a423813f117e37e780594dbfff5b90b70d86b1bfcd1c",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Comment on the role of abbreviated notation."
+  },
+  {
+    "unit": 6,
+    "span": [
+      7845,
+      8217
+    ],
+    "sha256": "f3e0e506bd68fdf2d1f98d60009223fa2c972bd156da54c8ae977afd631726e5",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-fold-bound-rename"
+    ],
+    "note": "For a family in maps-to notation, the replacement body agrees under equality of the two variable names. Distinct-variable restrictions keep the new name out of the old body, the old name out of the new body, and both names out of the index set. The renamed family is equal as a function and therefore has the same fold."
+  },
+  {
+    "unit": 6,
+    "span": [
+      8218,
+      8497
+    ],
+    "sha256": "5556d83c4855baa4f34089e30dd66888194115f8f96ee6248c6586015223ba6f",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "df-gd-neutral",
+      "gd-neutral-left",
+      "gd-neutral-right",
+      "gd-neutral-left-imp",
+      "gd-neutral-right-imp"
+    ],
+    "note": "E lies in the carrier and both multiplication orders with each carrier element give that element."
+  },
+  {
+    "unit": 6,
+    "span": [
+      8498,
+      8593
+    ],
+    "sha256": "2a81dc2f282d6d6f8dd016fe94c9bf312f7f237b9d6937af2820bfe42e466be4",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-neutral-unique"
+    ],
+    "note": "Pairwise equality of two neutral elements gives uniqueness whenever one exists. Neither associativity nor commutativity enters the proof."
+  },
+  {
+    "unit": 6,
+    "span": [
+      8593,
+      8961
+    ],
+    "sha256": "78dcffbb07881aba045cf94d1e9a41eeb1289a10e76ec8eb92a8a08d99e6a8ed",
+    "kind": "proof",
+    "status": "checked",
+    "labels": [
+      "gd-neutral-unique"
+    ],
+    "note": "Steps 77 and 66 instantiate the left and right neutral laws at the other neutral element. The final equality follows by transitivity with the common operation value.",
+    "proof_steps": {
+      "gd-neutral-unique": [
+        "77",
+        "66",
+        "qed"
+      ]
+    }
+  },
+  {
+    "unit": 6,
+    "span": [
+      8962,
+      9030
+    ],
+    "sha256": "585df549941b05bf7f6df59da22d1c7e04e9422debfc457656489c4416ce7c91",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Transition from definitions to examples."
+  },
+  {
+    "unit": 6,
+    "span": [
+      9030,
+      9646
+    ],
+    "sha256": "f03a1055edd0f664a48c5c6da812fc6e2932001af83f96b1139168b3e7052f85",
+    "kind": "example",
+    "status": "checked",
+    "labels": [
+      "gd-closed-restriction-law",
+      "gd-z-addition-law",
+      "gd-z-multiplication-law",
+      "gd-z-subtraction-law",
+      "gd-q-addition-law",
+      "gd-q-multiplication-law",
+      "gd-q-subtraction-law",
+      "gd-re-addition-law",
+      "gd-re-multiplication-law",
+      "gd-re-subtraction-law",
+      "gd-restriction-assoc",
+      "gd-restriction-comm",
+      "gd-restriction-neutral",
+      "gd-z-addition-assoc",
+      "gd-z-addition-comm",
+      "gd-z-addition-neutral",
+      "gd-z-multiplication-assoc",
+      "gd-z-multiplication-comm",
+      "gd-z-multiplication-neutral",
+      "gd-q-addition-assoc",
+      "gd-q-addition-comm",
+      "gd-q-addition-neutral",
+      "gd-q-multiplication-assoc",
+      "gd-q-multiplication-comm",
+      "gd-q-multiplication-neutral",
+      "gd-re-addition-assoc",
+      "gd-re-addition-comm",
+      "gd-re-addition-neutral",
+      "gd-re-multiplication-assoc",
+      "gd-re-multiplication-comm",
+      "gd-re-multiplication-neutral",
+      "gd-one-differs-from-zero-minus-one",
+      "gd-subtraction-not-comm",
+      "gd-subtraction-not-assoc",
+      "gd-subtraction-no-neutral",
+      "gd-z-subtraction-not-comm",
+      "gd-z-subtraction-not-assoc",
+      "gd-z-subtraction-no-neutral",
+      "gd-q-subtraction-not-comm",
+      "gd-q-subtraction-not-assoc",
+      "gd-q-subtraction-no-neutral",
+      "gd-re-subtraction-not-comm",
+      "gd-re-subtraction-not-assoc",
+      "gd-re-subtraction-no-neutral"
+    ],
+    "note": "For each of ZZ, QQ and RR, the law uses the graph of the complex operation restricted to the square of the stated carrier. The corresponding set.mm closure lemma for each carrier and operation gives the exact codomain. The complex associativity and commutativity laws transfer pointwise to each restricted addition and multiplication, with closure for the intermediate arguments. Zero for addition and one for multiplication belong to each carrier and satisfy both identity equations. For subtraction, the two orders of 1 and 0 and the two associations of three ones both compare 1 with 0 minus 1. Any neutral element satisfies the left equation at 0, which forces it to be 0, and then the left equation at 1 fails. The nine carrier-specific negative assertions use these witnesses, covering the three negative claims on all three carriers."
+  },
+  {
+    "unit": 6,
+    "span": [
+      9647,
+      10296
+    ],
+    "sha256": "94960080d0273b74efe8966cb4ec399e6f53bd515cdb5b8882146a9e76c07a36",
+    "kind": "example",
+    "status": "checked",
+    "labels": [
+      "gd-square-restriction-law",
+      "gd-division-domain",
+      "gd-one-nonzero-rational",
+      "gd-two-nonzero-rational",
+      "gd-qstar-multiplication-law",
+      "gd-qstar-division-law",
+      "gd-qstar-multiplication-assoc",
+      "gd-qstar-multiplication-comm",
+      "gd-qstar-multiplication-neutral",
+      "gd-division-no-zero-denominator",
+      "gd-q-division-not-law",
+      "gd-two-differs-from-half",
+      "gd-division-witness-not-comm",
+      "gd-qstar-division-not-comm",
+      "gd-division-witness-not-assoc",
+      "gd-qstar-division-not-assoc",
+      "gd-division-witness-no-neutral",
+      "gd-qstar-division-no-neutral"
+    ],
+    "note": "Use QQ minus the singleton of zero as the carrier and restrict each operation graph to its square. qmulcl and qdivcl prove rational closure, and mulne0 and divne0 show the outputs are nonzero. The restriction of multiplication is associative and commutative and has neutral element 1. For division the two orders of 2 and 1, and the two associations of three twos, each compare 2 with 1/2. Evaluating a proposed left identity at 1 forces it to be 1, then evaluation at 2 contradicts the same inequality. The set.mm graph df-div omits every input pair with second coordinate 0. In particular (1,0) belongs to the full rational square and is absent from the domain of the restricted graph, so division is not a law on QQ. This uses domain membership directly."
+  },
+  {
+    "unit": 6,
+    "span": [
+      10297,
+      10656
+    ],
+    "sha256": "8b14b4e285e4ccf31de565f0f20a0a5eb83b2ed48652ba1e500bc006929cb550",
+    "kind": "example",
+    "status": "checked",
+    "labels": [
+      "gd-nn-gcd-law",
+      "gd-lcm-domain",
+      "gd-nn-lcm-law",
+      "gd-nn-gcd-assoc",
+      "gd-nn-gcd-comm",
+      "gd-nn-lcm-assoc",
+      "gd-nn-lcm-comm",
+      "gd-nn-lcm-neutral",
+      "gd-nn-gcd-no-neutral",
+      "gd-nn0-gcd-zero-neutral"
+    ],
+    "note": "For this example N is the positive integers NN. The exclusion of zero is required by the claimed absence of a gcd neutral element. The extra theorem gd-nn0-gcd-zero-neutral checks that zero is neutral when the carrier includes zero. The native gcd and lcm graphs on integer pairs are restricted to NN squared, with positive closure from gcdnncl and lcmn0cl. gcdass, gcdcom, lcmass and lcmcom give both algebraic laws, and lcm1 gives both identity equations at 1 by commutativity. For a proposed positive gcd neutral element E, E+1 is also positive, and gcd(E,E+1) is at most E. The left identity equation would require this gcd to be E+1, contradicting E<E+1."
+  },
+  {
+    "unit": 6,
+    "span": [
+      10657,
+      11001
+    ],
+    "sha256": "4bda6b619aa75de7bb1c6801000dc4735ba05b3b579204b7361fd50250d5fd0f",
+    "kind": "example",
+    "status": "checked",
+    "labels": [
+      "gd-endofunction-compose-value",
+      "gd-endofunction-compose-law",
+      "gd-endofunction-composition-is-law",
+      "gd-endofunction-compose-assoc",
+      "gd-endofunction-composition-is-assoc",
+      "gd-endofunction-identity-is-self-map",
+      "gd-endofunction-compose-neutral",
+      "gd-endofunction-composition-has-identity",
+      "gd-noncommuting-witnesses",
+      "gd-endofunction-compose-not-comm",
+      "gd-endofunction-composition-not-commutative",
+      "gd-endofunctions-comm-on-subsingleton"
+    ],
+    "note": "For a set E, the carrier E ^m E is the set of self-maps. Its operation graph maps the ordered pair (f,g) to f composed with g. Closure follows from fco and associativity from coass, with the values of the indexed graph linked to ordinary composition. The identity is the identity mapping on E, correcting j_X on source line 186, and both identity equations follow from fcoi1 and fcoi2. The printed noncommutativity assertion needs two distinct elements of E. Their constant maps give different constants when composed in the two orders. The operation is commutative when E is contained in a singleton, including the empty and singleton cases."
+  },
+  {
+    "unit": 6,
+    "span": [
+      11002,
+      11388
+    ],
+    "sha256": "a143d2771bc99da3d14232b9bbc925bdc7c5a8625baff2dc2f5c4a37a9e3f2f4",
+    "kind": "example",
+    "status": "checked",
+    "labels": [
+      "gd-powerset-union-value",
+      "gd-powerset-union-law",
+      "gd-powerset-union-assoc",
+      "gd-powerset-union-comm",
+      "gd-powerset-union-neutral",
+      "gd-powerset-intersection-value",
+      "gd-powerset-intersection-law",
+      "gd-powerset-intersection-assoc",
+      "gd-powerset-intersection-comm",
+      "gd-powerset-intersection-neutral"
+    ],
+    "note": "The carrier is the power set of E. The two maps-to graphs give exactly union and intersection at pairs of subsets. Closure gives laws into the power set, and the set identities unass, inass, uncom and incom give associativity and commutativity. The neutral element of union is the empty set by un0 and symmetry. The full set E is a member of its own power set and is neutral for intersection because each operand is a subset of E, by dfss2 and symmetry."
+  },
+  {
+    "unit": 6,
+    "span": [
+      11389,
+      11757
+    ],
+    "sha256": "65b71e98596544f2e847fc6a5d2a80d474eeec2c96653bdd60fc1cc68b87c9a3",
+    "kind": "example",
+    "status": "checked",
+    "labels": [
+      "gd-cross-product-law",
+      "gd-cross-axis-one",
+      "gd-cross-axis-one-coordinate-1",
+      "gd-cross-axis-one-coordinate-2",
+      "gd-cross-axis-one-coordinate-3",
+      "gd-cross-axis-two",
+      "gd-cross-axis-two-coordinate-1",
+      "gd-cross-axis-two-coordinate-2",
+      "gd-cross-axis-two-coordinate-3",
+      "gd-cross-witness-forward-third",
+      "gd-cross-witness-reverse-third",
+      "gd-cross-witness-forward-first",
+      "gd-cross-witness-square-first",
+      "gd-cross-witness-square-third",
+      "gd-cross-witness-right-associated-second",
+      "gd-cross-witness-left-associated-second",
+      "gd-cross-product-not-commutative",
+      "gd-nonassociative-repeat-witness",
+      "gd-cross-product-not-associative"
+    ],
+    "note": "Identify the vectors based at O with coordinates in an oriented orthonormal frame, namely functions from the interval 1 through 3 to RR. The native graph df-crossp has exactly the square of that carrier as its domain, and crosspcld proves closure. For the first and second coordinate-axis vectors the two orders give third coordinates 1 and 0 minus 1. For the first, first and second axis vectors, the two associations give second coordinates 0 minus 1 and 0. Each discrepancy refutes the corresponding algebraic law by equality of function values."
+  },
+  {
+    "unit": 6,
+    "span": [
+      11758,
+      11792
+    ],
+    "sha256": "06a6cb946a031c29fea9bcc3258f219888f34aef243a82444354731aba7964af",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Subsection heading."
+  },
+  {
+    "unit": 6,
+    "span": [
+      11792,
+      12266
+    ],
+    "sha256": "8b71d33b331c84a628b7d776109e14c6530aed1c87ebb3a849161c58096a3bc5",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "df-gd-leftinv",
+      "df-gd-rightinv",
+      "df-gd-inv"
+    ],
+    "note": "Under the stated law and neutral-element assumptions, U belongs to the carrier and has the specified equation in each order. A reflection meets both conditions."
+  },
+  {
+    "unit": 6,
+    "span": [
+      12267,
+      12359
+    ],
+    "sha256": "3b46786bb51e5d846c75ac841293c43b2b9484d03452784c73d9f0596a3fa90f",
+    "kind": "definition",
+    "status": "checked",
+    "labels": [
+      "df-gd-invertible"
+    ],
+    "note": "A restricted existential quantifies the candidate reflection over the same carrier. Membership of A and neutrality of E are the assumptions in the preceding definition."
+  },
+  {
+    "unit": 6,
+    "span": [
+      12359,
+      13132
+    ],
+    "sha256": "30e886cb4f8f8afc8ebbe63806796a896bfc1d8ab00edb9e3c993ed4d449ba6c",
+    "kind": "example",
+    "status": "checked",
+    "labels": [
+      "gd-q-reciprocal-reflection",
+      "gd-q-invertible-iff-nonzero",
+      "gd-q-additive-negative"
+    ],
+    "note": "The terms inverse and negative retain the two equations in the definition of reflection. For the multiplication law on all rationals the reciprocal 1/A belongs to QQ and satisfies both equations with neutral element 1 for every nonzero A. Conversely, a rational left reflection gives a product equal to 1, which forces A to be nonzero. Existence and uniqueness are aligned with Theorem 2. For rational addition the two equations with identity 0 hold for the negative -A, illustrating the additive notation."
+  },
+  {
+    "unit": 6,
+    "span": [
+      13133,
+      13917
+    ],
+    "sha256": "b9a6a9ea52ec335bedaff8669fdb52563bc2c789f66bb95a58077f830643676b",
+    "kind": "example",
+    "status": "checked",
+    "labels": [
+      "gd-endofunction-bijection-converse-reflection",
+      "gd-endofunction-left-implies-injective",
+      "gd-endofunction-right-implies-surjective",
+      "gd-endofunction-injective-extension",
+      "gd-endofunction-injective-has-left",
+      "gd-endofunction-choice-section",
+      "gd-endofunction-surjective-has-right",
+      "gd-endofunction-invertible-implies-bijective",
+      "gd-endofunction-bijective-is-invertible",
+      "gd-endofunction-inverse-is-converse",
+      "gd-endofunction-left-reflection-condition",
+      "gd-endofunction-right-reflection-condition",
+      "gd-doubling-has-halving-left-inverse",
+      "gd-halving-has-doubling-right-inverse",
+      "gd-doubling-composition-not-identity",
+      "gd-doubling-has-no-right-inverse",
+      "gd-halving-has-no-left-inverse"
+    ],
+    "note": "On the exact endofunction composition graph, the left reflection equation is g composed after f equals the identity on E, and the right equation is f composed after g equals that identity. Existence in the carrier implies injectivity or surjectivity respectively. For the reverse injection implication extend the converse on the image by a constant on its complement. The empty-domain case uses the empty identity. For the reverse surjection implication, ac7g chooses a function inside the converse with full domain, yielding a right inverse. The two directions of the bijection characterization use Theorem 2. The converse of a bijection satisfies both equations and equals every two-sided reflection. On the nonnegative integers doubling and halving with default value zero give the two one-sided cases. The shared equation makes halving a left inverse of doubling and doubling a right inverse of halving. One is outside the image of doubling, and a left inverse of halving would equal doubling and supply the missing equation."
+  },
+  {
+    "unit": 6,
+    "span": [
+      13917,
+      14355
+    ],
+    "sha256": "e33aa039e402d5d7ee1a15dfda8d8387ff304adc274a3d64553efd5ef7e4d732",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-reflections-equal",
+      "gd-reflection-from-sides",
+      "gd-invertible-iff-sides",
+      "gd-invertible-unique-left",
+      "gd-invertible-unique-right",
+      "gd-invertible-unique-reflection",
+      "gd-reflections-equal-imp",
+      "gd-reflection-from-sides-imp"
+    ],
+    "note": "With associativity, a neutral element and A in the carrier, invertibility is equivalent to existence of a left reflection and a right reflection in the carrier. Given a two-sided witness, comparison with its opposite-sided equation proves restricted unique existence separately for left, right and two-sided reflections. The shared equality chain is the one in the book."
+  },
+  {
+    "unit": 6,
+    "span": [
+      14355,
+      15253
+    ],
+    "sha256": "d3878805f26676c447d6cd514b89d922f10fe10f04d2929b7bd8562da9c021eb",
+    "kind": "proof",
+    "status": "checked",
+    "labels": [
+      "gd-reflections-equal",
+      "gd-reflection-from-sides"
+    ],
+    "note": "The displayed proof first uses neutrality, substitutes the left reflection equation, reassociates, substitutes the right reflection equation and uses neutrality again. The common-witness proof then rewrites the right equation at the left witness. The quantified statement is tracked separately.",
+    "proof_steps": {
+      "gd-reflections-equal": [
+        "58",
+        "62",
+        "66",
+        "69",
+        "70",
+        "qed"
+      ],
+      "gd-reflection-from-sides": [
+        "qed"
+      ]
+    }
+  },
+  {
+    "unit": 6,
+    "span": [
+      15254,
+      15627
+    ],
+    "sha256": "2434493a35820afe85a90e47969e960f11eaddeee7df94c7e03d4e88f6646ab2",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Standing associative-law and neutral-element hypotheses and naming convention following uniqueness."
+  },
+  {
+    "unit": 6,
+    "span": [
+      15627,
+      15881
+    ],
+    "sha256": "cd4a21a9b233b00bbcbb08c97c962864ef23a7c57a208560c949806a357b4741",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-reflection-flip",
+      "gd-product-reflection"
+    ],
+    "note": "For a carrier element A, a reflection U of A has reflection A. For reflexible A and C with respective reflections U and V, their product has reflection V F U. The earlier equality of one-sided reflections justifies the book’s definite article."
+  },
+  {
+    "unit": 6,
+    "span": [
+      15882,
+      16504
+    ],
+    "sha256": "6d442529d42ddb46cd70c137c34b0598f166d78e7fd0a359062f429a211df572",
+    "kind": "proof",
+    "status": "checked",
+    "labels": [
+      "gd-reflection-flip",
+      "gd-product-reflection"
+    ],
+    "note": "The flip proof uses the two inverse equations in reverse order. The two product checks reassociate (steps 75 and 92), use the relevant inverse equation (79 and 99), and remove the neutral element (82 and 102), yielding E in both orders (84 and 107).",
+    "proof_steps": {
+      "gd-reflection-flip": [
+        "qed"
+      ],
+      "gd-product-reflection": [
+        "75",
+        "79",
+        "82",
+        "84",
+        "92",
+        "99",
+        "102",
+        "107",
+        "qed"
+      ]
+    }
+  },
+  {
+    "unit": 6,
+    "span": [
+      16504,
+      17086
+    ],
+    "sha256": "c279583fd7c218a86670584353333789a02a3faea78612149eaa11a2871c4a2d",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-reflection-flip",
+      "gd-product-reflection",
+      "gd-comm-product-reflection"
+    ],
+    "note": "The operations and witnesses are the same in either notation. The commutative version uses the book’s additive order U F V; it follows by commuting the reflected factors."
+  },
+  {
+    "unit": 6,
+    "span": [
+      17087,
+      17277
+    ],
+    "sha256": "f0ec791e258e9f99f88b05c6922bee3668f805fe0c74ef102489981c00748f0c",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-left-solution",
+      "gd-left-solution-witness"
+    ],
+    "note": "With U the reflection of A and C in the carrier, the witness U F C is in the carrier and solves the equation. For arbitrary X in the carrier, solving it is equivalent to X = U F C. These give existence and uniqueness with the explicit witness."
+  },
+  {
+    "unit": 6,
+    "span": [
+      17278,
+      17624
+    ],
+    "sha256": "227ada80bc041d558a48a181d4634f8b38bc6484450fcb43f428be228a37ea06",
+    "kind": "proof",
+    "status": "checked",
+    "labels": [
+      "gd-left-solution",
+      "gd-left-solution-witness"
+    ],
+    "note": "The forward chain reassociates after multiplying on the left by U, then removes the neutral element to give X = U F C. The converse substitutes U F C on the right of A, reassociates, and removes E. The witness lemma obtains the solution by using the biconditional at U F C.",
+    "proof_steps": {
+      "gd-left-solution": [
+        "64",
+        "66",
+        "68",
+        "69",
+        "77",
+        "82",
+        "84",
+        "85",
+        "qed"
+      ],
+      "gd-left-solution-witness": [
+        "qed"
+      ]
+    }
+  },
+  {
+    "unit": 6,
+    "span": [
+      17625,
+      17958
+    ],
+    "sha256": "da44aac2f3d29555da629125ad2db2da1937ac9f56530f91580e8bdcd3692558",
+    "kind": "result",
+    "status": "checked",
+    "labels": [
+      "gd-left-solution",
+      "gd-left-solution-witness",
+      "gd-comm-left-solution",
+      "gd-comm-solution-witness"
+    ],
+    "note": "The original result gives the multiplicative solution a^{-1}b. In the additive case commutativity changes U F C to C F U. Both the equation and carrier membership of that witness are checked."
+  },
+  {
+    "unit": 6,
+    "span": [
+      17958,
+      18293
+    ],
+    "sha256": "e847a082fe3c7727014a34d6b46fb01e0a8232d09d04cfd3b0dc896deb004db4",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Terminology convention for the remainder of the book."
+  }
+]

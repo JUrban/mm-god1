@@ -1,0 +1,8 @@
+godNegativeInfinity : Elem mmClass.
+godExtendedRealAddition : Elem mmClass.
+godUnivariatePowerSeriesRing : Elem mmClass.
+godPolynomialVariableSelection : Elem mmClass.
+godMultivariateTotalDegree : Elem mmClass.
+godHomogeneousPolynomialGrading : Elem mmClass.
+godPointwiseRelation : Elem mmClass -> Elem mmClass.
+godPolynomialEvaluation : Elem mmClass.

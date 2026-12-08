@@ -1,0 +1,33 @@
+godFieldInvolution : "#2 is an involution on #1" | $\operatorname{FieldInvolution}_{#1}(#2)$
+godSesquilinearForm : "#3 is a sesquilinear form on #1 with #2" | $\operatorname{Sesquilinear}_{#1,#2}(#3)$
+godHermitianForm : "#3 is a Hermitian form on #1 with #2" | $\operatorname{Hermitian}_{#1,#2}(#3)$
+godLeftLinearForms : "the linear form operation" | $\operatorname{LFnl}$
+godLeftDual : "the dual space operation" | $\operatorname{LDual}$
+godAdjoint : $\operatorname{Adj}_{#1,#2;#3,#4}(#5)$
+godMatrixAdjoint : "the adjoint of #2 with #1" | $\operatorname{Adj}_{#1}(#2)$
+godOrthogonal : $#3 \perp_{#1,#2} #4$
+godOrthComplement : "the orthogonal complement of #3 in #1 with #2" | $\operatorname{OrthComplement}_{#1,#2}(#3)$
+godLeftAnnihilator : "the annihilator of #2 in #1" | $\operatorname{Ann}_{#1}(#2)$
+godFirstProjectionOperator : "the first projection operator" | $\operatorname{proj}_{1}$
+godOrthonormalBasis : $\operatorname{OrthonormalBasis}_{#1,#2}(#3,#4)$
+godPositiveDefinite : "#2 is positive definite on #1" | $\operatorname{PositiveDefinite}_{#1}(#2)$
+godNegativeDefinite : "#2 is negative definite on #1" | $\operatorname{NegativeDefinite}_{#1}(#2)$
+godPositiveSemidefinite : $\operatorname{PositiveSemidefinite}_{#1}(#2)$
+godNegativeSemidefinite : $\operatorname{NegativeSemidefinite}_{#1}(#2)$
+godIndefinite : "#2 is indefinite on #1" | $\operatorname{Indefinite}_{#1}(#2)$
+godFormAutomorphism : "#3 is an automorphism of #2 on #1" | $\operatorname{FormAutomorphism}_{#1,#2}(#3)$
+godFormAutomorphismGroup : $\operatorname{GL}_{#1}(#2)$
+godStandardHermitianForm : $\operatorname{StdHerm}_{#1,#2,#3}$
+godUnitaryGroup : $\operatorname{U}_{#3}(#2,#1)$
+godOrthogonalGroup : $\operatorname{O}(#2,#1)$
+godSpecialOrthogonalGroup : $\operatorname{SO}(#2,#1)$
+godNormalEndomorphism : "#3 is normal with respect to #2 on #1" | $\operatorname{Normal}_{#1,#2}(#3)$
+godClosedInterval : $[,]$
+godArcCosine : $\arccos$
+godClosedSets : $\operatorname{ClosedSets}$
+godClosedLinearSubspaces : $\operatorname{ClosedLinearSubspaces}$
+godSubcomplexHilbertSpaces : $\operatorname{Hilbert}_{\mathbb R,\mathbb C}$
+godHilbertOrthocomplement : $\operatorname{Orthocomplement}$
+godOpenSets : $\operatorname{OpenSets}$
+godEvenIntegers : $\operatorname{Even}$
+godOddIntegers : $\operatorname{Odd}$

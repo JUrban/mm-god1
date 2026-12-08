@@ -1,0 +1,7 @@
+godLinearEvaluation : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godModuleHomomorphism : Elem mmClass.
+godFinitelyGeneratedModules : Elem mmClass.
+godModuleBases : Elem mmClass.
+godLinearlyIndependentSets : Elem mmClass.
+godModuleIsomorphismRelation : Elem mmClass.
+godFunctionSupport : Elem mmClass.

@@ -1,0 +1,7 @@
+godAnnihilator : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godVectorSpaceDimension : Elem mmClass.
+godStrictCardinalityDomination : Elem mmClass.
+godExtendedNonnegativeIntegers : Elem mmClass.
+godLinearMapRank : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godVectorFamilyRank : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godMatrixRank : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.

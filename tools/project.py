@@ -5,10 +5,11 @@ import json
 import os
 import sys
 import tempfile
+from fcntl import LOCK_EX, LOCK_NB, flock
 from pathlib import Path
-from native import KIT, assemble, check_defs, export, verify
+from native import KIT, LOCAL, assemble, check_defs, export, verify
 from pages import publish
-from reading import readings
+from reading import prepare_readings, readings
 from source import digest, read_items, read_project
 
 
@@ -23,6 +24,8 @@ def main():
     group.add_argument("--chars", nargs=2, type=int, metavar=("START", "END"))
     build = sub.add_parser("build")
     build.add_argument("--complete", action="store_true")
+    build.add_argument("--native-preflight", type=Path,
+                       help="reuse a native export from a matching draft database")
     args = parser.parse_args()
     project = args.project.resolve()
     config, source, units = read_project(project)
@@ -46,9 +49,18 @@ def main():
         print(source[a:b])
         return
 
-    items = read_items(project, source, units)
     builds = project / "build"
     builds.mkdir(exist_ok=True)
+    with (builds / ".lock").open("a") as lock:
+        try:
+            flock(lock, LOCK_EX | LOCK_NB)
+        except BlockingIOError:
+            parser.exit(2, f"A build is already running for {project}.\n")
+        build_project(project, builds, config, source, units, args.complete, args.native_preflight)
+
+
+def build_project(project, builds, config, source, units, complete, native_preflight=None):
+    items = read_items(project, source, units)
     out = Path(tempfile.mkdtemp(prefix="run-", dir=builds))
     try:
         declarations, definitions = assemble(project, out)
@@ -58,8 +70,15 @@ def main():
         orphan = set(declarations) - set(definitions) - linked
         if orphan:
             raise ValueError("Unlinked project assertions: " + ", ".join(sorted(orphan)))
+        # Normalize the library search path before the first Informath call.
+        # The runner prepends its own paths and keys the cache on the remainder.
+        local_libs = {str(LOCAL / "gf/usr/lib"), str(LOCAL / "compat/lib/x86_64-linux-gnu")}
+        inherited = os.environ.get("LD_LIBRARY_PATH", "").split(os.pathsep)
+        os.environ["LD_LIBRARY_PATH"] = os.pathsep.join(path for path in inherited if path not in local_libs)
+        prepare_readings(project, out)
         verify(out)
-        records = export(out, sorted(linked), args.complete)
+        records = export(out, sorted(linked), complete, previous=builds / "current",
+                         definitions=definitions, preflight=native_preflight)
         check_defs(records, definitions)
         for label in linked.intersection(declarations):
             kind, body, filename = declarations[label]
@@ -76,8 +95,8 @@ def main():
         if any(r["assertion"]["mm"].split()[0] != "|-" for r in records.values()):
             raise ValueError("An item needs a logical assertion")
         macros = readings(project, out, records, definitions, items, source)
-        report = publish(out, config, source, units, items, records, macros)
-        if args.complete and (not linked or any(r["pending"] or r["unreviewed_spans"] for r in report.values())):
+        report = publish(out, config, source, units, items, records, macros, previous=builds / "current")
+        if complete and (not linked or any(r["pending"] or r["unreviewed_spans"] for r in report.values())):
             raise ValueError("The source has pending items or unreviewed material")
         # Publish only a finished, consistent set of outputs. Keep the last good run on failure.
         link = builds / (out.name + ".link")

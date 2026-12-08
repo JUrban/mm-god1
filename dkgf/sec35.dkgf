@@ -1,0 +1,3 @@
+godEvaluationAtCommutingElement : "the value of #3 at #4 in #1" | $\operatorname{Eval}_{#1,#2}(#3,#4)$
+godReducedJordanBlock : "#4 is a reduced Jordan block over #2 on #1" | $\operatorname{JordanBlock}_{#1,#2,#3}(#4)$
+godJordanForm : "#3 is a Jordan normal form over #2 on #1" | $\operatorname{JordanForm}_{#1,#2}(#3)$

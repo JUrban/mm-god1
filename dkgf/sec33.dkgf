@@ -1,0 +1,8 @@
+godPolynomialFunctionDegree : "the polynomial function degree operation" | $\operatorname{deg}$
+godSupremum : $\sup_{#2,#3}(#1)$
+godPrimeIdeals : "the prime ideal operator" | $\operatorname{PrmIdeal}$
+godFieldExtensionRelation : "the field extension relation" | $\mathrel{\operatorname{FldExt}}$
+godFiniteFieldExtensionRelation : "the finite field extension relation" | $\mathrel{\operatorname{FinExt}}$
+godAlgebraicFieldExtensionRelation : "the algebraic field extension relation" | $\mathrel{\operatorname{AlgExt}}$
+godFieldExtensionDegree : "the degree of a field extension" | $\operatorname{ExtDeg}$
+godWordSubstring : "the word segment operation" | $\operatorname{substr}$

@@ -1,0 +1,12 @@
+godStructureSlot : Elem mmClass -> Elem mmClass.
+godStructureSlotReplacement : Elem mmClass.
+godQuadraticExtension : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godImaginaryUnit : Elem mmClass.
+godRealPart : Elem mmClass.
+godImaginaryPart : Elem mmClass.
+godComplexExponential : Elem mmClass.
+godCosine : Elem mmClass.
+godSine : Elem mmClass.
+godPi : Elem mmClass.
+godTangent : Elem mmClass.
+godRingDivision : Elem mmClass.

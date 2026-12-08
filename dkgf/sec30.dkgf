@@ -1,0 +1,6 @@
+godDerivation : "#2 is a derivation of #1" | $\operatorname{Derivation}(#1,#2)$
+godPartialDerivatives : "partial derivative" | $\operatorname{PartialDerivative}$
+godOrdinalTwo : $2_{\mathrm{ord}}$
+godFallingFactorial : $\operatorname{FallFac}$
+godRationalRingHomomorphism : $\operatorname{QQHom}$
+godAnalyticDerivative : $\mathbin{\mathrm{D}}$

@@ -1,0 +1,12 @@
+godStructureSlot : $\operatorname{Slot}(#1)$
+godStructureSlotReplacement : $\operatorname{sSet}$
+godQuadraticExtension : $\left(#1\right)[\sqrt{#2}]$
+godImaginaryUnit : $\mathrm{i}$
+godRealPart : $\operatorname{Re}$
+godImaginaryPart : $\operatorname{Im}$
+godComplexExponential : $\exp$
+godCosine : $\cos$
+godSine : $\sin$
+godPi : $\pi$
+godTangent : $\tan$
+godRingDivision : $\mathop{/_{r}}$

@@ -1,0 +1,6 @@
+godDerivation : Elem mmClass -> Elem mmClass -> Prop.
+godPartialDerivatives : Elem mmClass.
+godOrdinalTwo : Elem mmClass.
+godFallingFactorial : Elem mmClass.
+godRationalRingHomomorphism : Elem mmClass.
+godAnalyticDerivative : Elem mmClass.

@@ -1,0 +1,2 @@
+godBasisTransition : $\operatorname{Tr}_{#1,#2}(#3,#4)$
+godMatrixSimilar : $#3 \sim_{#1,#2} #4$

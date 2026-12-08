@@ -1,0 +1,13 @@
+godBookCharacteristicPolynomial : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godMatrixToPolynomialMatrix : Elem mmClass.
+godStandardCharPoly : Elem mmClass.
+godMatrixTrace : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godUpperTriangular : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godTriangulable : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godSplitPolynomial : Elem mmClass -> Elem mmClass -> Prop.
+godMatrixTriangulable : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godDiagonal : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godDiagonalizable : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godEigenspace : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godMatrixDiagonalizable : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godMatrixSemisimple : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.

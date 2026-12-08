@@ -1,0 +1,53 @@
+godLaw : "#1 is a law of composition on #2" | $\operatorname{Law}(#1,#2)$
+godAssoc : "#1 is associative on #2" | $\operatorname{Assoc}(#1,#2)$
+godComm : "#1 is commutative on #2" | $\operatorname{Comm}(#1,#2)$
+godNeutral : "#1 is a neutral element of #2 on #3" | $\operatorname{Neutral}(#1,#2,#3)$
+godLeftinv : $\operatorname{LInv}(#1,#2;#3,#4,#5)$
+godRightinv : $\operatorname{RInv}(#1,#2;#3,#4,#5)$
+godInv : $\operatorname{Inv}(#1,#2;#3,#4,#5)$
+godInvertible : "#1 is invertible with respect to #3 on #4" | $\operatorname{Invertible}(#1;#2,#3,#4)$
+godFoldSequence : $\operatorname{seq}(#1;#2,#3)$
+godZero : $0$
+godOne : $1$
+godTwo : $2$
+godThree : $3$
+godIntegerTail : $\mathbb{Z}_{\geq}$
+godIntegers : $\mathbb{Z}$
+godIntegerAdd : $+$
+godIntegerInterval : $\ldotp\ldotp\ldotp$
+godTrue : $\top$
+godPower : $\operatorname{Pow}_{#2}(#1,#3)$
+godSingleton : "the singleton of #1" | $\{#1\}$
+godComplex : $\mathbb{C}$
+godInjection : $#1 : #2 \xrightarrow{\mathrm{inj}} #3$
+godSurjection : $#1 : #2 \xrightarrow{\mathrm{surj}} #3$
+godBijection : "#1 is a bijection from #2 to #3" | $#1 : #2 \xrightarrow{\mathrm{bij}} #3$
+godEndofunctionMonoid : $\operatorname{EndoMonoid}$
+godBase : $\operatorname{Base}$
+godIdentityOfStructure : $0_{g}$
+godCompose : "the composition of #1 and #2" | $#1\circ #2$
+godMapsFrom : $\operatorname{MapsFrom}$
+godConverse : "the converse of #1" | $#1^{-1}$
+godIdentity : $\operatorname{id}$
+godRestriction : "the restriction of #1 to #2" | $#1\upharpoonright #2$
+godIntegerHalfOpen : $\mathinner{\ldotp\ldotp}\!{<}$
+godPositiveIntegers : $\mathbb{N}_{>0}$
+godNonnegativeIntegers : $\mathbb{N}_{\ge 0}$
+godRationals : $\mathbb{Q}$
+godReals : $\mathbb{R}$
+godPositiveReals : $\mathbb{R}_{>0}$
+godSubtract : $-$
+godDivide : $/$
+godNegate : $-#1$
+godIntegerMultiply : $\cdot$
+godCrossProduct : $\times$
+godLeq : $\leq$
+godLess : $<$
+godGcd : $\operatorname{gcd}$
+godLcm : $\operatorname{lcm}$
+godAbs : $\operatorname{abs}$
+godDivides : $\mid$
+godInfimum : $\inf_{#2,#3}(#1)$
+godOrders : $#1\mathrel{\operatorname{Or}}#2$
+godUnequal : "#1 is not equal to #2" | $#1\ne#2$
+godRelation : $#2\mathrel{#1}#3$

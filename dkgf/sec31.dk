@@ -1,0 +1,10 @@
+godHighestCommonFactor : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godCoprimeTuple : Elem mmClass -> Elem mmClass -> Prop.
+godLeastCommonMultiple : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godRingIrreducibles : Elem mmClass.
+godWordPrefix : Elem mmClass.
+godWordLastSymbol : Elem mmClass.
+godRingPrimeElements : Elem mmClass.
+godPrimeExponent : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godIndicatorFunction : Elem mmClass.
+godFractionPrimeExponent : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.

@@ -1,0 +1,23 @@
+godMagmas : $\operatorname{Mgm}$
+godDomains : $\operatorname{Domn}$
+godRingInverse : $\operatorname{invr}$
+godNonzeroRings : $\operatorname{NzRing}$
+godDivisionSubrings : $\operatorname{SubDRing}$
+godTwoSidedIdeals : $\operatorname{2Ideal}$
+godRingDivisibility : $\operatorname{RingDivides}$
+godLeftIdeals : $\operatorname{LIdeal}$
+godRingHomomorphisms : $\operatorname{RingHom}$
+godRingSpan : $\operatorname{RSpan}$
+godCommutativeDomains : $\operatorname{IDomn}$
+godRingCharacteristic : $\operatorname{char}$
+godBinomialCoefficient : $\operatorname{binom}$
+godSemirings : $\operatorname{SRing}$
+godBinomialValue : binomial_Fun2 | $\binom{#1}{#2}$
+godRingPower : "the power of #2 to #3 in #1" | $\left(#2\right)^{#3}_{#1}$
+godRingIsomorphismRelation : $\cong_{\mathrm{Ring}}$
+godRingIsomorphisms : $\mathrm{RingIso}$
+godLeftPrincipalIdeals : $\operatorname{LPIdeal}$
+godLeftPrincipalIdealRings : $\mathrm{LPIR}$
+godOppositeRing : $\operatorname{oppR}$
+godPrincipalIdealDomains : $\mathrm{PID}$
+godRngs : $\mathrm{Rng}$

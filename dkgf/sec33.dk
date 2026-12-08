@@ -1,0 +1,8 @@
+godPolynomialFunctionDegree : Elem mmClass.
+godSupremum : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godPrimeIdeals : Elem mmClass.
+godFieldExtensionRelation : Elem mmClass.
+godFiniteFieldExtensionRelation : Elem mmClass.
+godAlgebraicFieldExtensionRelation : Elem mmClass.
+godFieldExtensionDegree : Elem mmClass.
+godWordSubstring : Elem mmClass.

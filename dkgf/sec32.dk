@@ -1,0 +1,9 @@
+godUnitaryUnivariatePolynomials : Elem mmClass.
+godPolynomialQuotient : Elem mmClass.
+godPolynomialRemainder : Elem mmClass.
+godRelationWellOrders : Elem mmClass -> Elem mmClass -> Prop.
+godRelationWellFounded : Elem mmClass -> Elem mmClass -> Prop.
+godRelationSetLike : Elem mmClass -> Elem mmClass -> Prop.
+godRelationPredecessors : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godPolynomialIdealGenerator : Elem mmClass.
+godLeadingCoefficientIdealSequence : Elem mmClass.

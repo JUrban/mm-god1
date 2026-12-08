@@ -6,6 +6,12 @@ mmMember : Elem mmClass -> Elem mmClass -> Prop.
 mmSubset : Elem mmClass -> Elem mmClass -> Prop.
 mmUnion : Elem mmClass -> Elem mmClass -> Elem mmClass.
 mmIntersection : Elem mmClass -> Elem mmClass -> Elem mmClass.
+mmPowerSet : Elem mmClass -> Elem mmClass.
+mmDifference : Elem mmClass -> Elem mmClass -> Elem mmClass.
+mmDomain : Elem mmClass -> Elem mmClass.
+mmRange : Elem mmClass -> Elem mmClass.
+mmFunctional : Elem mmClass -> Prop.
+mmClassIf : Prop -> Elem mmClass -> Elem mmClass -> Elem mmClass.
 mmEmpty : Elem mmClass.
 mmUniverse : Elem mmClass.
 mmValue : Elem mmClass -> Elem mmClass -> Elem mmClass.
@@ -13,3 +19,15 @@ mmBinary : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
 mmPair : Elem mmClass -> Elem mmClass -> Elem mmClass.
 mmProduct : Elem mmClass -> Elem mmClass -> Elem mmClass.
 mmMap : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+mmMapsTo : Elem mmClass -> (Elem mmSet -> Elem mmClass) -> Elem mmClass.
+mmMapGraph : (Elem mmSet -> Prop) -> (Elem mmSet -> Elem mmClass) -> (Elem mmSet -> Elem mmClass) -> Elem mmClass.
+mmBinaryMapGraph : (Elem mmSet -> Elem mmSet -> Prop) -> (Elem mmSet -> Elem mmSet -> Elem mmClass) -> Elem mmClass.
+mmDescribe : (Elem mmSet -> Prop) -> Elem mmClass.
+mmClassOf : (Elem mmSet -> Prop) -> Elem mmClass.
+mmPairClassOf : (Elem mmSet -> Elem mmSet -> Prop) -> Elem mmClass.
+mmIndexedProduct : (Elem mmSet -> Prop) -> (Elem mmSet -> Elem mmClass) -> Elem mmClass.
+mmIndexedSum : Elem mmClass -> (Elem mmSet -> Elem mmClass) -> Elem mmClass.
+mmIndexedNumericProduct : Elem mmClass -> (Elem mmSet -> Elem mmClass) -> Elem mmClass.
+mmIndexedIntersection : (Elem mmSet -> Prop) -> (Elem mmSet -> Elem mmClass) -> Elem mmClass.
+mmIndexedUnion : (Elem mmSet -> Prop) -> (Elem mmSet -> Elem mmClass) -> Elem mmClass.
+mmDisjointFamily : (Elem mmSet -> Prop) -> (Elem mmSet -> Elem mmClass) -> Prop.

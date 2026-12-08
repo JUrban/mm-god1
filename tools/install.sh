@@ -46,4 +46,4 @@ for lang in Dedukti Agda Lean Rocq; do
 done
 cd "$INFORMATH_ROOT"
 make english_grammar
-stack --jobs 5 --local-bin-path "$localdir/bin" install --ghc-options=-O0
+stack --work-dir .stack-work-optimized --jobs 2 --local-bin-path "$localdir/bin" install --ghc-options=-O2

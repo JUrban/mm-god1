@@ -1,0 +1,7 @@
+godLinearEvaluation : $\operatorname{Eval}_{#1,#2}(#3)$
+godModuleHomomorphism : $\operatorname{LMHom}$
+godFinitelyGeneratedModules : $\operatorname{LFinGen}$
+godModuleBases : $\operatorname{LBasis}$
+godLinearlyIndependentSets : $\operatorname{LIndS}$
+godModuleIsomorphismRelation : $\simeq_{m}$
+godFunctionSupport : $\operatorname{supp}$

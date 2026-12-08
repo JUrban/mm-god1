@@ -1,0 +1,4 @@
+godFractionField : "fraction field" | $\operatorname{Frac}$
+godRightRegularElements : $\operatorname{RLReg}$
+godFractionEquivalence : $\mathrel{\sim_{\mathrm{RL}}}$
+godRingLocalization : "ring localization" | $\operatorname{RLocal}$

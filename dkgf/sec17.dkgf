@@ -1,0 +1,5 @@
+godSubmoduleSumOperation : $\\mathbin{+_{\\mathrm{sub}}}$
+godLeftSemiringModules : $\\operatorname{SLMod}$
+godModuleComplement : $\\operatorname{Complement}_{#1}(#2,#3)$
+godDirectSummand : $\\operatorname{DirectSummand}_{#1}(#2)$
+godModuleProjection : $\\operatorname{Projection}_{#1}(#2)$

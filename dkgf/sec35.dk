@@ -1,0 +1,3 @@
+godEvaluationAtCommutingElement : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godReducedJordanBlock : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godJordanForm : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.

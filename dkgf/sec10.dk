@@ -1,0 +1,4 @@
+godNormalizedScalarAction : Elem mmClass.
+godRightModule : Elem mmClass -> Prop.
+godTransposeModuleAction : Elem mmClass -> Elem mmClass.
+godRightCoordinatePower : Elem mmClass -> Elem mmClass -> Elem mmClass.

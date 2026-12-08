@@ -1,0 +1,5 @@
+godAffineSpace : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godAffineDisplacement : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godOriginCombination : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godAffineLinearVariety : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godAffineLine : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.

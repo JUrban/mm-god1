@@ -1,0 +1,7 @@
+godNoetherianLeftModules : $\\operatorname{LNoeM}$
+godNoetherianLeftRings : $\\operatorname{LNoeR}$
+godNoetherianClosureSystems : $\\operatorname{NoeACS}$
+godMaximalLeftIdeals : $\\operatorname{MaxLeftIdeal}$
+godProperSubsetRelation : $\\operatorname{ProperSubsetRelation}$
+godProperSubset : $#1 \\subsetneq #2$
+godStrictTotalOrderOn : $\\operatorname{StrictTotalOrderOn}(#1,#2)$

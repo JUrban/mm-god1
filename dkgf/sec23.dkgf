@@ -1,0 +1,4 @@
+godPermutationSignature : "the permutation signature operation" | $\operatorname{sgn}$
+godEvenPermutations : "the even permutation operation" | $\operatorname{Alt}$
+godRealSign : "the real sign operation" | $\operatorname{sgn}$
+godOrderIsomorphism : $#1\mathrel{\operatorname{Isom}_{#4,#5}}(#2,#3)$

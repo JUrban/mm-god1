@@ -1,0 +1,14 @@
+[
+  {
+    "unit": 0,
+    "span": [
+      1144,
+      3050
+    ],
+    "sha256": "324eada5b49e2b84f81d768bc5bbc2eb721ee7395d0c6ea563d19f3e14ba84c9",
+    "kind": "context",
+    "status": "context",
+    "labels": [],
+    "note": "Chapter overview and historical motivation. The descriptions of applications illustrate scope without asserting a specific result."
+  }
+]

@@ -1,0 +1,33 @@
+godFieldInvolution : Elem mmClass -> Elem mmClass -> Prop.
+godSesquilinearForm : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godHermitianForm : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godLeftLinearForms : Elem mmClass.
+godLeftDual : Elem mmClass.
+godAdjoint : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godMatrixAdjoint : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godOrthogonal : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godOrthComplement : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godLeftAnnihilator : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godFirstProjectionOperator : Elem mmClass.
+godOrthonormalBasis : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godPositiveDefinite : Elem mmClass -> Elem mmClass -> Prop.
+godNegativeDefinite : Elem mmClass -> Elem mmClass -> Prop.
+godPositiveSemidefinite : Elem mmClass -> Elem mmClass -> Prop.
+godNegativeSemidefinite : Elem mmClass -> Elem mmClass -> Prop.
+godIndefinite : Elem mmClass -> Elem mmClass -> Prop.
+godFormAutomorphism : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godFormAutomorphismGroup : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godStandardHermitianForm : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godUnitaryGroup : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godOrthogonalGroup : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godSpecialOrthogonalGroup : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godNormalEndomorphism : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godClosedInterval : Elem mmClass.
+godArcCosine : Elem mmClass.
+godClosedSets : Elem mmClass.
+godClosedLinearSubspaces : Elem mmClass.
+godSubcomplexHilbertSpaces : Elem mmClass.
+godHilbertOrthocomplement : Elem mmClass.
+godOpenSets : Elem mmClass.
+godEvenIntegers : Elem mmClass.
+godOddIntegers : Elem mmClass.

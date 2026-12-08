@@ -1,0 +1,8 @@
+godNegativeInfinity : "negative infinity" | $-\infty$
+godExtendedRealAddition : "extended real addition" | $+_{\overline{\mathbb{R}}}$
+godUnivariatePowerSeriesRing : "the univariate power series ring" | $\operatorname{PwSer1}$
+godPolynomialVariableSelection : $\operatorname{selectVars}$
+godMultivariateTotalDegree : $\operatorname{totalDegree}$
+godHomogeneousPolynomialGrading : $\operatorname{HomPoly}$
+godPointwiseRelation : $\operatorname{PointwiseRelation}(#1)$
+godPolynomialEvaluation : "polynomial evaluation" | $\operatorname{eval}$

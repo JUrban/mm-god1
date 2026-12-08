@@ -1,0 +1,3 @@
+godMatrixAdjugate : $\operatorname{Adj}$
+godDeletedRowColumnSubmatrix : $\operatorname{SubMat}$
+godColumnReplacementMatrices : $\operatorname{ColReplace}$

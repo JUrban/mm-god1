@@ -1,0 +1,23 @@
+godMagmas : Elem mmClass.
+godDomains : Elem mmClass.
+godRingInverse : Elem mmClass.
+godNonzeroRings : Elem mmClass.
+godDivisionSubrings : Elem mmClass.
+godTwoSidedIdeals : Elem mmClass.
+godRingDivisibility : Elem mmClass.
+godLeftIdeals : Elem mmClass.
+godRingHomomorphisms : Elem mmClass.
+godRingSpan : Elem mmClass.
+godCommutativeDomains : Elem mmClass.
+godRingCharacteristic : Elem mmClass.
+godBinomialCoefficient : Elem mmClass.
+godSemirings : Elem mmClass.
+godBinomialValue : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godRingPower : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godRingIsomorphismRelation : Elem mmClass.
+godRingIsomorphisms : Elem mmClass.
+godLeftPrincipalIdeals : Elem mmClass.
+godLeftPrincipalIdealRings : Elem mmClass.
+godOppositeRing : Elem mmClass.
+godPrincipalIdealDomains : Elem mmClass.
+godRngs : Elem mmClass.

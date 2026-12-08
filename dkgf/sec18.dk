@@ -1,0 +1,7 @@
+godNoetherianLeftModules : Elem mmClass.
+godNoetherianLeftRings : Elem mmClass.
+godNoetherianClosureSystems : Elem mmClass.
+godMaximalLeftIdeals : Elem mmClass.
+godProperSubsetRelation : Elem mmClass.
+godProperSubset : Elem mmClass -> Elem mmClass -> Prop.
+godStrictTotalOrderOn : Elem mmClass -> Elem mmClass -> Prop.

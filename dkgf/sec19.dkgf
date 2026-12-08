@@ -1,0 +1,7 @@
+godAnnihilator : $(#2)^{0}_{#1}$
+godVectorSpaceDimension : $\dim$
+godStrictCardinalityDomination : $\mathrel{\prec}$
+godExtendedNonnegativeIntegers : $\mathbb{N}_{\ge 0}\cup\{+\infty\}$
+godLinearMapRank : $\operatorname{rank}_{#1}(#2)$
+godVectorFamilyRank : $\operatorname{rank}_{#1}(#2)$
+godMatrixRank : $\operatorname{rank}_{#1;#2,#3}(#4)$

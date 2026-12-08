@@ -1,0 +1,2 @@
+godModuleIsomorphisms : $\operatorname{LMIso}$
+godUncurry : $\operatorname{uncurry}(#1)$

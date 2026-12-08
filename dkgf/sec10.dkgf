@@ -1,0 +1,4 @@
+godNormalizedScalarAction : $\operatorname{scal}$
+godRightModule : $\operatorname{RightMod}(#1)$
+godTransposeModuleAction : $\operatorname{opMod}(#1)$
+godRightCoordinatePower : $\operatorname{RightPower}(#1,#2)$

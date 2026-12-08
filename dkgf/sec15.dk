@@ -1,0 +1,2 @@
+godBasisTransition : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godMatrixSimilar : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.

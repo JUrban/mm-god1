@@ -1,0 +1,53 @@
+godLaw : Elem mmClass -> Elem mmClass -> Prop.
+godAssoc : Elem mmClass -> Elem mmClass -> Prop.
+godComm : Elem mmClass -> Elem mmClass -> Prop.
+godNeutral : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godLeftinv : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godRightinv : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godInv : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godInvertible : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godFoldSequence : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godZero : Elem mmClass.
+godOne : Elem mmClass.
+godTwo : Elem mmClass.
+godThree : Elem mmClass.
+godIntegerTail : Elem mmClass.
+godIntegers : Elem mmClass.
+godIntegerAdd : Elem mmClass.
+godIntegerInterval : Elem mmClass.
+godTrue : Prop.
+godPower : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godSingleton : Elem mmClass -> Elem mmClass.
+godComplex : Elem mmClass.
+godInjection : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godSurjection : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godBijection : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.
+godEndofunctionMonoid : Elem mmClass.
+godBase : Elem mmClass.
+godIdentityOfStructure : Elem mmClass.
+godCompose : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godMapsFrom : Elem mmClass.
+godConverse : Elem mmClass -> Elem mmClass.
+godIdentity : Elem mmClass.
+godRestriction : Elem mmClass -> Elem mmClass -> Elem mmClass.
+godIntegerHalfOpen : Elem mmClass.
+godPositiveIntegers : Elem mmClass.
+godNonnegativeIntegers : Elem mmClass.
+godRationals : Elem mmClass.
+godReals : Elem mmClass.
+godPositiveReals : Elem mmClass.
+godSubtract : Elem mmClass.
+godDivide : Elem mmClass.
+godNegate : Elem mmClass -> Elem mmClass.
+godIntegerMultiply : Elem mmClass.
+godCrossProduct : Elem mmClass.
+godLeq : Elem mmClass.
+godLess : Elem mmClass.
+godGcd : Elem mmClass.
+godLcm : Elem mmClass.
+godAbs : Elem mmClass.
+godDivides : Elem mmClass.
+godInfimum : Elem mmClass -> Elem mmClass -> Elem mmClass -> Elem mmClass.
+godOrders : Elem mmClass -> Elem mmClass -> Prop.
+godUnequal : Elem mmClass -> Elem mmClass -> Prop.
+godRelation : Elem mmClass -> Elem mmClass -> Elem mmClass -> Prop.

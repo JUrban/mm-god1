@@ -1,0 +1,13 @@
+godBookCharacteristicPolynomial : "the characteristic polynomial of #3 over #2 on #1" | $p_{#3}^{#1,#2}$
+godMatrixToPolynomialMatrix : "the matrix coefficient embedding" | $\operatorname{MatEmb}$
+godStandardCharPoly : "the standard characteristic polynomial operator" | $\operatorname{CharPlyMat}$
+godMatrixTrace : "the trace of #3 over #2 on #1" | $\operatorname{Tr}_{#1,#2}(#3)$
+godUpperTriangular : "#3 is an upper triangular matrix over #2 on #1" | $\operatorname{UpperTri}_{#1,#2}(#3)$
+godTriangulable : "#3 is similar to a triangular matrix on #1 over #2" | $\operatorname{Triangulable}_{#1,#2}(#3)$
+godSplitPolynomial : "#2 splits over #1" | $\operatorname{Splits}_{#1}(#2)$
+godMatrixTriangulable : "#3 is similar to an upper triangular matrix over #2 on #1" | $\operatorname{MatTriang}_{#1,#2}(#3)$
+godDiagonal : "#3 is a diagonal matrix over #2 on #1" | $\operatorname{Diagonal}_{#1,#2}(#3)$
+godDiagonalizable : "#3 is similar to a diagonal matrix on #1 over #2" | $\operatorname{Diagonalizable}_{#1,#2}(#3)$
+godEigenspace : "the eigenspace of #2 in #1 for #3" | $\operatorname{Eig}_{#1,#2}(#3)$
+godMatrixDiagonalizable : "#3 is similar to a diagonal matrix on #1 over #2" | $\operatorname{MatDiagonalizable}_{#1,#2}(#3)$
+godMatrixSemisimple : "#3 is a semisimple matrix on #1 over #2" | $\operatorname{MatSemisimple}_{#1,#2}(#3)$
