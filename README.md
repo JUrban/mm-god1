@@ -1,49 +1,73 @@
 # Godement’s Algebra in Metamath
 
-The project joins checked Metamath statements and proofs to the exact UTF-8 source of the book. Informath reads a projection of the native syntax trees and instantiated proof steps. Its English and symbolic LaTeX appear alongside the source in a local index. The project fits the exporter → Dedukti → Informath workflow used for Rocq and Agda in the supplied checkout. The entry point here is the project driver.
+This project formalizes the main mathematical development of Godement’s algebra text in Metamath. It uses Informath to generate English and symbolic readings from the formal statements and proof steps. The source ledger connects the original TeX passages to Metamath labels and individual proof steps.
 
-## Commands
+The main-text audit covers 32 source units and 1,383 checked definition, result, and proof passages. Examples and exercises were deferred where the main text could proceed without them. The current formalization contains 5,454 project proofs. The bundled readings come from the audited publication with 5,443 project proofs and 472,555 aligned proof lines. Eleven additional lemmas for §31 Exercise 8(f) are already in the formal sources. [Audit and remaining work](STATUS.md#main-text-audit-before-pausing-on-2026-11-27) · [Reading snapshot](readings/README.md)
 
-From `/project/godement` run the following.
+## Verify the proofs
 
-| Command | Result |
-|---|---|
-| `make units` | Titles and character ranges from the TeX headings |
-| `python3 tools/project.py anchor --lines 47 47` | An exact excerpt and ledger fields, using one-based inclusive lines |
-| `python3 tools/project.py anchor --chars START END` | A finer excerpt, using zero-based Unicode character offsets and an exclusive end |
-| `make build` | Native verification, frame audit, Informath readings and the local review index |
-| `make smoke` | Full end-to-end test on an unrelated synthetic text, including rejection tests |
-| `make complete` | Fresh native and independent mmj2 replay of the full database, plus the source coverage gate |
-| `make checkpoint` | Timestamped archive and checksum of editable project files and progress notes |
-| `make setup` | Rebuild the local tools on Linux x86-64 from the supplied archive, checkout and pinned downloads |
+From the repository root, run the following on Linux with Python 3.11+, GNU Make, and a Metamath executable on `PATH`. The driver also finds the workspace executable at `../.local/bin/metamath`. [Metamath executable and installation instructions](https://github.com/metamath/metamath-exe)
 
-Use `source env.sh` in Bash for direct access to `metamath`, `RunInformath`, `gf`, and the private Stack environment. The setup builds the executable and English/LaTeX PGF from the same Informath sources. The build requires Python 3, GCC, make, Java 8+ (including javac), curl, unzip, dpkg-deb and the usual Linux build utilities. Tool downloads, Haskell packages and the compiler live under `../.local`. `make build` discovers these paths itself.
-
-The builder runs one publication at a time and uses up to four Informath workers. It checks the reading vocabulary before starting proof verification and export. It reuses native records for append-only changes in compatible scopes. A verified conservative grammar extension rebuilds the parser table and can reuse the existing proof records. It also reuses unchanged readings when new independent vocabulary is appended and the old LaTeX macros match. Section pages share a MathJax configuration file so adding a macro can preserve pages whose contents are unchanged. MMJ2 uses a heap limit of 6 GB when rebuilding its parser and 4 GB when it can reuse the parser. The exporter writes each parsed proof step as it goes, so large JSON records do not need a second in-memory representation.
-
-## Starting the long-term goal
-
-Paste this in Codex with `/project` as the workspace when ready to begin.
-
-```text
-/goal Formalize all mathematical content of /project/god1.tex in Metamath using /project/godement/AGENTS.md. Work through the actual source in book order, prioritizing main results before independent exercises. Reuse pinned set.mm, follow the book’s proofs, and record any necessary corrections against exact source spans. Maintain the Informath English and symbolic readings, proof texts, section index and resumable checkpoints as you go. Finish when every mathematical item, including the exercises, has an audited formal counterpart, all source spans are accounted for, and make -C /project/godement complete passes.
+```sh
+make verify
 ```
 
-## Inputs and outputs
+This assembles [`mm/`](mm/) in dependency order and replays every proof against the bundled [`vendor/set.mm`](vendor/set.mm). It needs only the clone and the verifier. The library is pinned to SHA-256 `f7049883bd7eaba65fa79e9d7fa25fc6b8c04ec8777589d81fec9561352b93b9`. Its upstream notices are preserved in the file. [Upstream set.mm](https://github.com/metamath/set.mm)
 
-- `project.json` pins the source. `mm/*.mm` are read in lexicographic dependency order. The generated database includes the fingerprinted `set.mm`. Write standalone, scope-balanced units and put local premises inside scopes.
-- `ledger/*.json` contains arrays of items. The fixture provides working examples, including several anchored passages pointing to the same theorem. Each item has `unit`, `span`, `sha256`, `kind`, `status`, `labels` and `note`. Kinds are `definition`, `result`, `example`, `exercise`, `proof` and `context`. Use `checked` for an audited mathematical passage with verified labels, `pending` for an open item, and `context` for headings or explanatory prose with a reason. A checked proof passage also carries `proof_steps`, a map from label to native proof-line IDs (including `qed`). The final gate requires coverage of the entire non-whitespace document body. Review the inventory against the text to catch partial or misclassified claims.
-- `operators.json` maps mmj2 syntax labels to Dedukti expressions. Argument names match those in the native syntax axiom. `operators.local.json` extends it. The driver preserves scope for quantification, restricted descriptions, and unary and binary maps-to expressions. The native restricted binders bind occurrences in the membership guard as well as in the body. The unique existential reading expands into a witness and an explicit equality with every competing witness. Each mapped ordinary constructor must account for every argument. For other binders add an explicit scope-aware translation with a fixture. Unmapped syntax stops the build and names the label.
-- `dkgf/*.dk` declares the types of display constants. `dkgf/*.dkgf` gives the verbal GF readings and symbolic forms. They build together across units. Start with existing GF functions. Consult the local Informath guides on symbol tables, grammar extensions and checking wording. The initial vocabulary covers propositional logic, basic set/class relations, ordered pairs, Cartesian products, functions and binary operation values. Extend it as the book introduces notation.
-- `definitions.json` optionally maps a new syntax axiom to its immediately following defining assertion. The checker admits explicit class equalities or wff biconditionals for a fresh constructor applied to distinct parameters. The body uses previously available operators and the constructor’s parameters. It may introduce dummy set variables bound by the standard universal or existential quantifiers. The definition must declare every dummy distinct from the other dummies and all parameters. More general binding forms require an explicit justification in the checker or an existing set.mm encoding. Keep unfinished mathematics in the ledger.
-- `build/current/formal.mm` and its adjacent `set.mm` symlink form the loadable database. `verify.log` records the proof check. `native.jsonl` contains mmj2’s frames, parse trees, premises and proof derivations. Informath uses `assertions.dk` to generate and rank candidate wordings for statements and `readings.dk` to generate symbolic readings for statements and proof lines. Its standard proof-text renderer reads `proof-units.json` in independent batches. The driver checks the table labels and assembles `proofs.tex` in declaration order. It limits English annotation combinations to eight per expression to bound the cost of rendering deeply nested proof steps. The views also use `base.dk`, `table.dkgf`, `readings.tsv`, `closest.tsv` and `formulas.tex`. `table-check.log` records the table audit and `mmj2.log` records independent full verification in a completion build. The LaTeX in the TSV uses the macros in `formulas.tex`.
-- `build/current/index.html` links each section. `index.json` includes the exact source ranges, each project assertion, reusable library labels, English and symbolic readings, per-item closest wording, scores and numbered proof lines with their dependencies. The browser renders math with a local MathJax bundle. Failed runs leave the last successful index in place. Timestamped checkpoints are independent of generated build output.
+## Read the formalization
 
-A Metamath schema has a frame as well as an expression. Both the English and formula views are accompanied by the mandatory distinct-variable pairs. Such a pair restricts variable occurrences in substitutions. It does not assert that two mathematical objects are unequal. Read the exact native frame when auditing binders. The Dedukti projection is a reading aid. Metamath and mmj2 establish proof validity.
+| Path | Contents |
+| --- | --- |
+| [`mm/`](mm/) | Definitions, assertions, and proofs grouped by section |
+| [`ledger/`](ledger/) | Exact TeX character spans and hashes, linked assertion labels, proof-step anchors, and pending items |
+| [`readings/`](readings/README.md) | Published English and symbolic statement tables, generated LaTeX proof texts, and MathJax macros |
+| [`dkgf/`](dkgf/), [`operators.json`](operators.json), [`operators.local.json`](operators.local.json) | Dedukti vocabulary, GF wording and notation, and mappings from Metamath syntax |
+| [`definitions.json`](definitions.json) | New syntax axioms paired with their checked defining assertions |
+| [`tools/`](tools/), [`fixtures/smoke/`](fixtures/smoke/) | Native exporter, source and definition audits, Informath pipeline, and an end-to-end fixture |
 
-## References
+The statement table records mandatory distinct-variable pairs. These restrict which variables may occur together in a Metamath substitution. Read the native assertion and its hypotheses when checking the exact theorem. Metamath establishes proof validity, and Informath provides a view of the verified derivation.
 
-- For working conventions and selecting existing proofs, use the [set.mm contribution guide](https://github.com/metamath/set.mm/blob/develop/CONTRIBUTING.md) and [Proof Explorer conventions](https://us.metamath.org/mpeuni/conventions.html).
-- For interactive proof construction and export, use the [Metamath program and manual](https://github.com/metamath/metamath-exe) and [mmj2](https://github.com/digama0/mmj2). The project uses mmj2’s public Java classes to parse the native syntax and obtain logical derivation steps for ordinary and compressed proofs.
-- For research on automated proof search in Metamath, see [Polu and Sutskever’s GPT-f paper](https://arxiv.org/abs/2009.03393). Proof search can help after the intended statement and source alignment have been established.
-- The local [Informath pipeline](../informath/doc/informalization-pipeline.md), [autoformalization template](../informath/autoformalize/README.md), and [Rocq exporter](../informath/scripts/rocq/README.md) explain the comparable stages in other projects.
+## Rebuild the Informath index
+
+The full build aligns readings with the original book. Place your exact UTF-8 copy of `god1.tex` next to the repository as `../god1.tex`. The file is supplied separately and the builder checks the SHA-256 in [`project.json`](project.json). An edited or re-encoded copy needs a new source alignment.
+
+```text
+workspace/
+  god1.tex
+  godement/      this repository
+  informath/     pinned Informath checkout
+  .local/       workspace tools installed by make setup
+```
+
+On Ubuntu 24.04 x86-64, install Python 3.11+, a JDK, GCC, GNU Make, curl, unzip, `dpkg-deb`, and the usual Linux build utilities. Have the Metamath executable on `PATH` or place the original workspace `metamath.tar.gz` beside the repository for the installer to compile. If the sibling Informath checkout and tools are already there, reuse them. For a fresh setup, run the following from the repository root.
+
+```sh
+git clone https://github.com/GrammaticalFramework/informath ../informath
+git -C ../informath checkout --detach f76532354dccccfc119da7f5a2ae3f0f91a79d81
+make setup
+make smoke
+```
+
+`make setup` installs the pinned build dependencies under `../.local` and builds Informath with its grammar. `make smoke` exercises the full pipeline on a small synthetic source and tests its rejection paths. For direct use of the installed tools, load `env.sh` in Bash.
+
+Run `make build` and open `build/current/index.html` for the section pages with source excerpts, statement readings, and numbered proof steps. The pipeline verifies the assembled database in Metamath, exports syntax trees and instantiated proof steps with mmj2, runs the definition and source-frame audits, and renders the Dedukti projection with Informath. It publishes only after all checks pass. The local `build/` directory can use several gigabytes. The builder admits one publication at a time, uses up to four Informath workers, and reuses compatible native records, readings, and section pages from the preceding publication.
+
+| Command | Purpose |
+| --- | --- |
+| `make units` | List the source units and their character ranges |
+| `python3 tools/project.py anchor --lines 47 47` | Show an exact excerpt and its ledger fields using one-based inclusive lines |
+| `python3 tools/project.py anchor --chars START END` | Use zero-based Unicode character offsets and an exclusive end |
+| `make complete` | Independently replay the database in mmj2 as well as Metamath and require complete mathematical coverage. Pending exercises and examples still prevent completion |
+| `make checkpoint` | Archive the editable project and print its checksum |
+
+Generated build trees, tool installs, and checkpoint archives are local. The checked-in readings can be inspected without rebuilding the index. [Reading files and provenance](readings/README.md)
+
+## Continue the formalization
+
+Use [`AGENTS.md`](AGENTS.md) for proof engineering, source anchoring, and the publication workflow. [`STATUS.md`](STATUS.md) records source decisions and the verified pause point. The repository history preserves the initial project, the main-text audit, and the verified exercise work at the pause.
+
+When ready to resume in Codex with the workspace layout above, use this goal.
+
+```text
+/goal Continue the Godement Metamath formalization from godement/STATUS.md. Follow godement/AGENTS.md and the exact god1.tex source. Maintain the native proofs, source ledger, and Informath publication as you close the remaining examples and exercises. Finish when every mathematical passage is audited and make -C godement complete passes.
+```
