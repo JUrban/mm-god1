@@ -1,8 +1,10 @@
-.PHONY: setup units build smoke complete checkpoint
+.PHONY: setup units verify build smoke complete checkpoint
 setup:
 	bash tools/install.sh
 units:
 	python3 tools/project.py units
+verify:
+	python3 tools/project.py verify
 build:
 	python3 tools/project.py build
 smoke:

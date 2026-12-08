@@ -9,7 +9,6 @@ from fcntl import LOCK_EX, LOCK_NB, flock
 from pathlib import Path
 from native import KIT, LOCAL, assemble, check_defs, export, verify
 from pages import publish
-from reading import prepare_readings, readings
 from source import digest, read_items, read_project
 
 
@@ -18,6 +17,7 @@ def main():
     parser.add_argument("--project", type=Path, default=KIT)
     sub = parser.add_subparsers(dest="cmd", required=True)
     sub.add_parser("units")
+    sub.add_parser("verify", help="replay the native proofs with the pinned database")
     span = sub.add_parser("anchor")
     group = span.add_mutually_exclusive_group(required=True)
     group.add_argument("--lines", nargs=2, type=int, metavar=("FIRST", "LAST"))
@@ -28,6 +28,14 @@ def main():
                        help="reuse a native export from a matching draft database")
     args = parser.parse_args()
     project = args.project.resolve()
+    if args.cmd == "verify":
+        with tempfile.TemporaryDirectory(prefix="godement-verify-") as directory:
+            out = Path(directory)
+            declarations, _ = assemble(project, out)
+            verify(out)
+            proofs = sum(kind == "$p" for kind, _, _ in declarations.values())
+            print(f"Verified the pinned library and {proofs:,} project proofs.")
+        return
     config, source, units = read_project(project)
     if args.cmd == "units":
         for n, (title, start, end) in units.items():
@@ -60,6 +68,8 @@ def main():
 
 
 def build_project(project, builds, config, source, units, complete, native_preflight=None):
+    from reading import prepare_readings, readings
+
     items = read_items(project, source, units)
     out = Path(tempfile.mkdtemp(prefix="run-", dir=builds))
     try:

@@ -3,6 +3,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 from pathlib import Path
 from source import digest
@@ -10,7 +11,7 @@ from source import digest
 KIT = Path(__file__).resolve().parents[1]
 ROOT = KIT.parent
 LOCAL = ROOT / ".local"
-BASE = ROOT / "metamath" / "set.mm"
+BASE = KIT / "vendor" / "set.mm"
 BASE_SHA = "f7049883bd7eaba65fa79e9d7fa25fc6b8c04ec8777589d81fec9561352b93b9"
 COMMENTS = re.compile(r"(?<!\S)\$\((?=\s).*?(?<=\s)\$\)(?!\S)", re.S)
 INCLUDE = b"$[ set.mm $]"
@@ -94,7 +95,11 @@ def assemble(project, out):
 
 
 def verify(out):
-    result = subprocess.run([LOCAL / "bin/metamath", "set scroll continuous",
+    local_verifier = LOCAL / "bin/metamath"
+    verifier = shutil.which(str(local_verifier)) or shutil.which("metamath")
+    if verifier is None:
+        raise ValueError("Install the Metamath executable on PATH or run make setup with the workspace source archive.")
+    result = subprocess.run([verifier, "set scroll continuous",
                              "read formal.mm", "verify proof *", "exit"], cwd=out,
                             capture_output=True, text=True, check=True, stdin=subprocess.DEVNULL)
     log = result.stdout + result.stderr

@@ -1,6 +1,6 @@
 # Formalizing Godement in Metamath
 
-Use the supplied, fingerprinted classical Metamath library in `../metamath/set.mm` as the foundation. Keep the book text and this library pristine. The mathematical deliverable is a replayable Metamath database. Dedukti files are generated reading inputs for Informath. Work under an explicit formalization request or active goal. The material in `fixtures/smoke` belongs exclusively to the installation test.
+Use the fingerprinted classical Metamath library in `vendor/set.mm` as the foundation. Keep the book text and this library pristine. The mathematical deliverable is a replayable Metamath database. Dedukti files are generated reading inputs for Informath. Work under an explicit formalization request or active goal. The material in `fixtures/smoke` belongs exclusively to the installation test.
 
 ## Work through a unit
 
@@ -14,7 +14,7 @@ Use the supplied, fingerprinted classical Metamath library in `../metamath/set.m
 
 ## Proof construction
 
-Run `source /project/godement/env.sh` in Bash. For a persistent CLI with the last built extension, start in `/project/godement/build/current` and run `metamath formal.mm`. Search by words, then by notation and mandatory hypotheses. These commands work on the supplied database:
+From the repository root, run `source env.sh` in Bash. For a persistent CLI with the last built extension, enter `build/current` and run `metamath formal.mm`. Search by words, then by notation and mandatory hypotheses. These commands work on the supplied database:
 
 ```text
 SEARCH * "modus ponens" /COMMENTS

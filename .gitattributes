@@ -1,0 +1,4 @@
+*.mm text eol=lf
+/vendor/set.mm -text linguist-vendored
+/readings/statements.tsv -text linguist-generated
+/readings/proofs.tex.gz binary

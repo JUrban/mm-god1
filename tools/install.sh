@@ -17,9 +17,21 @@ fetch() {
   echo "$expected  $file" | sha256sum -c -
 }
 cd "$root"
-echo '047ce9519aecee5af375f8c04531060fed06e1c6cb58281d41772ab4cebc4d58  metamath.tar.gz' | sha256sum -c -
-if [[ ! -d metamath ]]; then tar xzf metamath.tar.gz; fi
-gcc -O2 -DINLINE=inline metamath/src/m*.c -o "$localdir/bin/metamath"
+if [[ ! -f $INFORMATH_ROOT/autoformalize/scripts/build-informal.py ]]; then
+  echo "Place the pinned Informath checkout at $INFORMATH_ROOT. See README.md." >&2
+  exit 1
+fi
+if ! command -v metamath >/dev/null; then
+  if [[ ! -d metamath/src && -f metamath.tar.gz ]]; then
+    echo '047ce9519aecee5af375f8c04531060fed06e1c6cb58281d41772ab4cebc4d58  metamath.tar.gz' | sha256sum -c -
+    tar xzf metamath.tar.gz
+  fi
+  if [[ ! -d metamath/src ]]; then
+    echo "Install the Metamath executable on PATH or place the workspace metamath.tar.gz in $root." >&2
+    exit 1
+  fi
+  gcc -O2 -DINLINE=inline metamath/src/m*.c -o "$localdir/bin/metamath"
+fi
 fetch "$dist/mmj2.jar" 1c6da0a935e15c63ab5f98e88614dfe7bb85c87835c874c509d0ab6f32e89ca0 https://github.com/digama0/mmj2/releases/download/v2.5.2/mmj2.jar
 fetch "$dist/tex-svg-full.js" a4354ff94fd868aea0cc6eaaa79a57fda0588646fc46ee3700a349ee0a11cbe6 https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js
 fetch "$dist/stack.tgz" b6df9168d471d917d955ee80553562ca2b0b3b1aa61cd1256199406c2d8c4eb4 https://github.com/commercialhaskell/stack/releases/download/v3.7.1/stack-3.7.1-linux-x86_64.tar.gz
